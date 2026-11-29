@@ -379,6 +379,16 @@
   "file": "Pikapika260214__rw-consulting-ppt.jpg",
   "still": "Pikapika260214__rw-consulting-ppt.jpg"
  },
+ "Rich627/slides-skill": {
+  "repo": "Rich627/slides-skill",
+  "url": "https://raw.githubusercontent.com/Rich627/slides-skill/HEAD/docs/previews/pitch-deck.png",
+  "alt": "Pitch deck example",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 470724,
+  "file": "Rich627__slides-skill.jpg",
+  "still": "Rich627__slides-skill.jpg"
+ },
  "Ronnie2025/codex-ppt-skill": {
   "repo": "Ronnie2025/codex-ppt-skill",
   "url": "https://raw.githubusercontent.com/Ronnie2025/codex-ppt-skill/HEAD/assets/examples/02-risk-framework.png",
@@ -1098,6 +1108,16 @@
   "bytes": 53533,
   "file": "nugrahalabib__AgentBuff-Presentation-Skills.jpg",
   "still": "nugrahalabib__AgentBuff-Presentation-Skills.jpg"
+ },
+ "oil-oil/oil-slide": {
+  "repo": "oil-oil/oil-slide",
+  "url": "https://raw.githubusercontent.com/oil-oil/oil-slide/HEAD/docs/assets/showcase.webp",
+  "alt": "三套示例：Oil Studio 新版本发布会（银盐黑白里的陶土小人），Oil Book 直播课程介绍（小黄书小人走完课程），Oil UI 开发者大会分享（画廊纸",
+  "score": 1.8,
+  "type": "image/webp",
+  "bytes": 379568,
+  "file": "oil-oil__oil-slide.jpg",
+  "still": "oil-oil__oil-slide.jpg"
  },
  "opitaru-sys/deck-dna": {
   "repo": "opitaru-sys/deck-dna",
