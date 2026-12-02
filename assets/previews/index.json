@@ -299,6 +299,16 @@
   "file": "Kevinyyy1__image-to-editable-pptx-v2.jpg",
   "still": "Kevinyyy1__image-to-editable-pptx-v2.jpg"
  },
+ "Krocean/PPHTML-BD": {
+  "repo": "Krocean/PPHTML-BD",
+  "url": "https://raw.githubusercontent.com/Krocean/PPHTML-BD/HEAD/assets/demo.gif",
+  "alt": "PowerPoint 편집 화면에서 슬라이드 쇼를 시작하면 슬라이드마다 웹 페이지가 그 자리에서 움직이는 실제 녹화 화면",
+  "score": 4.8,
+  "type": "image/gif",
+  "bytes": 4421998,
+  "file": "Krocean__PPHTML-BD.gif",
+  "still": "Krocean__PPHTML-BD.jpg"
+ },
  "LearnAIHubC/LearnDeck": {
   "repo": "LearnAIHubC/LearnDeck",
   "url": "https://raw.githubusercontent.com/LearnAIHubC/LearnDeck/HEAD/assets/learn-deck-cover-en.png",
@@ -769,6 +779,16 @@
   "file": "grunion-ai__decklet.gif",
   "still": "grunion-ai__decklet.jpg"
  },
+ "gzimmerdev/consulting-slide-skill": {
+  "repo": "gzimmerdev/consulting-slide-skill",
+  "url": "https://raw.githubusercontent.com/gzimmerdev/consulting-slide-skill/HEAD/docs/images/example-mix_olive.png",
+  "alt": "mix_olive",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 72643,
+  "file": "gzimmerdev__consulting-slide-skill.jpg",
+  "still": "gzimmerdev__consulting-slide-skill.jpg"
+ },
  "hanlulong/econ-slides-skill": {
   "repo": "hanlulong/econ-slides-skill",
   "url": "https://raw.githubusercontent.com/hanlulong/econ-slides-skill/HEAD/docs/images/sample-punchline.png",
@@ -1118,6 +1138,16 @@
   "bytes": 379568,
   "file": "oil-oil__oil-slide.jpg",
   "still": "oil-oil__oil-slide.jpg"
+ },
+ "open-deck-org/opendeck": {
+  "repo": "open-deck-org/opendeck",
+  "url": "https://raw.githubusercontent.com/open-deck-org/opendeck/HEAD/docs/screenshots/thumbnail-rail.png",
+  "alt": "The thumbnail rail showing all five slides",
+  "score": 1.8,
+  "type": "image/png",
+  "bytes": 75897,
+  "file": "open-deck-org__opendeck.jpg",
+  "still": "open-deck-org__opendeck.jpg"
  },
  "opitaru-sys/deck-dna": {
   "repo": "opitaru-sys/deck-dna",
