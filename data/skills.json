@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "source": "https://agentskillshub.top/best/ppt-presentation/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "wuyoscar/GPT-Image2-Skill",
    "path": null,
-   "stars": 6238,
+   "stars": 6252,
    "description": "GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing",
    "kind": "general",
    "security_grade": "safe",
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "tfriedel/claude-office-skills",
    "path": null,
-   "stars": 851,
+   "stars": 852,
    "description": "Office document creation and editing skills for Claude Code - PPTX, DOCX, XLSX, and PDF workflows with automation support",
    "kind": "general",
    "security_grade": "safe",
@@ -63,7 +63,7 @@
   {
    "repo_full_name": "minhnv0807/ai-business-skills",
    "path": null,
-   "stars": 725,
+   "stars": 727,
    "description": "138 bilingual AI marketing skills (69 VN + 69 Global) for Claude Code, OpenCode, Codex, VS Code. Four role SOP packs — content, design, performance, leader ops — plus strategy, personal brand, AI avatar, dropshipping, design master, knowledge library. 4 regions (US/EU/SEA/LATAM) + Vietnam 2025-2026. Companion: opa-kit.",
    "kind": "general",
    "security_grade": "safe",
@@ -73,7 +73,7 @@
   {
    "repo_full_name": "mucsbr/ppt-agent-workflow-san",
    "path": null,
-   "stars": 657,
+   "stars": 659,
    "description": "渐进交互式ppt生成skill",
    "kind": "general",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "epoko77-ai/design-diversity",
    "path": null,
-   "stars": 304,
+   "stars": 307,
    "description": "AI가 만든 PPT·웹사이트·발표가 다 비슷해 보이는 문제를 푸는 디자인 팩 100종 — PPT 60(편집 가능한 네이티브 .pptx) + 웹 30(단일 HTML 원페이지) + HTML 발표 10(브라우저에서 바로 발표하는 다이내믹 덱). Claude Code design-pick 스킬 포함 · v5 powered by Opus 5.5",
    "kind": "general",
    "security_grade": "safe",
@@ -123,7 +123,7 @@
   {
    "repo_full_name": "marekkirejczyk/skills",
    "path": null,
-   "stars": 157,
+   "stars": 158,
    "description": "Agent skills: repo-presentation turns a codebase into an onboarding slide deck. Installable as a Claude Code plugin or with npx skills.",
    "kind": "general",
    "security_grade": "safe",
@@ -143,7 +143,7 @@
   {
    "repo_full_name": "gnipbao/knowledge-cat-ppt-skill",
    "path": null,
-   "stars": 99,
+   "stars": 100,
    "description": "Story-first Agent Skill for creating, routing, and QA-checking PPT, HTML, and image-first presentation decks",
    "kind": "general",
    "security_grade": "safe",
@@ -171,24 +171,24 @@
    "license": null
   },
   {
-   "repo_full_name": "touying-typ/seaslides",
-   "path": null,
-   "stars": 54,
-   "description": "AI skills for presentation slides generation with Typst and Touying",
-   "kind": "general",
-   "security_grade": "safe",
-   "language": "Typst",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "zhuyansen/awesome-codex-ppt-skills",
    "path": null,
-   "stars": 54,
+   "stars": 56,
    "description": "Open-source skills and tools that let Codex, Claude Code and other coding agents make slides. Sorted by type, each security-graded. English / 中文.",
    "kind": "general",
    "security_grade": "safe",
    "language": null,
    "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "touying-typ/seaslides",
+   "path": null,
+   "stars": 55,
+   "description": "AI skills for presentation slides generation with Typst and Touying",
+   "kind": "general",
+   "security_grade": "safe",
+   "language": "Typst",
+   "license": "MIT"
   },
   {
    "repo_full_name": "wangzan101/html-to-ppt-pdf",
@@ -263,7 +263,7 @@
   {
    "repo_full_name": "nugrahalabib/AgentBuff-Presentation-Skills",
    "path": null,
-   "stars": 9,
+   "stars": 10,
    "description": "Agent skill for slide decks: see three styles, build one HTML file, export PDF, PNG, JPG or PowerPoint from the same render. Based on Frontend Slides (MIT). Works in any coding agent.",
    "kind": "general",
    "security_grade": "safe",
@@ -273,7 +273,7 @@
   {
    "repo_full_name": "kiselas/every-slide-is-code",
    "path": null,
-   "stars": 8,
+   "stars": 9,
    "description": "Every slide is code: an Agent Skill for Claude Code, Codex and ChatGPT that builds presentations as one HTML file. Animated charts and diagrams, cinematic transitions, presenter view, PDF/PPTX export and a linter.",
    "kind": "general",
    "security_grade": "safe",
@@ -343,7 +343,7 @@
   {
    "repo_full_name": "icip-cas/PPTAgent",
    "path": null,
-   "stars": 5293,
+   "stars": 5296,
    "description": "An Agentic Framework for Reflective PowerPoint Generation",
    "kind": "pptx",
    "security_grade": "safe",
@@ -353,7 +353,7 @@
   {
    "repo_full_name": "GordenSun/GordenPPTSkill",
    "path": null,
-   "stars": 4277,
+   "stars": 4288,
    "description": "AI-friendly PPT builder skill: 17 hand-polished Chinese PPTX templates + non-destructive text-only editing tools (python-pptx based). Pick a template, write edits.json, build a real .pptx with the layout intact. Personal/research use only.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -363,7 +363,7 @@
   {
    "repo_full_name": "ningzimu/image-to-editable-ppt-skill",
    "path": null,
-   "stars": 3609,
+   "stars": 3625,
    "description": "Codex skill for converting slide images, PDFs, and image-based PPTX files into editable PowerPoint decks.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -373,7 +373,7 @@
   {
    "repo_full_name": "GordenSun/GordenSuperPPTSkills",
    "path": null,
-   "stars": 2341,
+   "stars": 2347,
    "description": "AI PPT赛道终结者，史上最最最强 PPT Skill！！！  使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件。",
    "kind": "pptx",
    "security_grade": "safe",
@@ -383,7 +383,7 @@
   {
    "repo_full_name": "GongRzhe/Office-PowerPoint-MCP-Server",
    "path": null,
-   "stars": 1862,
+   "stars": 1863,
    "description": "A MCP (Model Context Protocol) server for PowerPoint manipulation using python-pptx. This server provides tools for creating, editing, and manipulating PowerPoint presentations through the MCP protocol.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -403,7 +403,7 @@
   {
    "repo_full_name": "JuneYaooo/gpt-image2-ppt-skills",
    "path": null,
-   "stars": 1505,
+   "stars": 1513,
    "description": "Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板\"抄\"成你的 PPT：gpt-image-2 仿版式、你换内容，另含 10 套精选风格。Claude Code / OpenClaw skill. ",
    "kind": "pptx",
    "security_grade": "safe",
@@ -423,7 +423,7 @@
   {
    "repo_full_name": "addsumtech/slides_maker",
    "path": null,
-   "stars": 719,
+   "stars": 721,
    "description": "Turn papers, code, and docs into presentation-ready, natively editable PPTX in Codex / Claude Code. Native charts and equations, speaker notes, click-build animations, and an independent critic review before delivery. Comes with a visual-language template library, updated continuously.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -433,7 +433,7 @@
   {
    "repo_full_name": "zhouwei713/luobo-ppt",
    "path": null,
-   "stars": 541,
+   "stars": 542,
    "description": "生成和美化可编辑原生 PPT 的 Agent Skill",
    "kind": "pptx",
    "security_grade": "safe",
@@ -443,7 +443,7 @@
   {
    "repo_full_name": "sunchaokun/PPT-Design-Skill",
    "path": null,
-   "stars": 532,
+   "stars": 533,
    "description": "Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode control, AI image generation, and fully editable PPTX. 面向专业演示设计场景，帮助用户从需求分析、视觉方向选择到原生可编辑 PPTX 交付，打造高质量、可持续修改的演示文稿。",
    "kind": "pptx",
    "security_grade": "safe",
@@ -463,7 +463,7 @@
   {
    "repo_full_name": "barun-saha/slide-deck-ai",
    "path": null,
-   "stars": 380,
+   "stars": 379,
    "description": "Co-create PowerPoint slide decks with AI",
    "kind": "pptx",
    "security_grade": "safe",
@@ -473,7 +473,7 @@
   {
    "repo_full_name": "hustcer/pptx-nova",
    "path": null,
-   "stars": 316,
+   "stars": 355,
    "description": "PowerPoint, rebuilt for agents. Not another slide generator. Create, edit, translate, and refurbish truly editable decks with DeckKit design systems, template-aware workflows, and visual QA. Powered by xdoc.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -483,7 +483,7 @@
   {
    "repo_full_name": "zouchenzhen/thesis-defense-pptx-skill",
    "path": null,
-   "stars": 285,
+   "stars": 286,
    "description": "Codex / Claude Skill for editable thesis-defense PPTX from PDF or LaTeX while preserving a PowerPoint template. 从论文 PDF / LaTeX 生成可编辑答辩 PPTX，并保留指定 PPT 模板风格。",
    "kind": "pptx",
    "security_grade": "safe",
@@ -503,7 +503,7 @@
   {
    "repo_full_name": "Akxan/ppt-agent-skill",
    "path": null,
-   "stars": 244,
+   "stars": 250,
    "description": "🎨 World-class AI presentation generator · 26 styles · 18 charts · benchmarked against Linear/Anthropic/Stripe/Apple/NYT — a Claude Code Skill that turns one sentence into design-agency-quality decks (HTML + editable PPTX with transitions & animations)",
    "kind": "pptx",
    "security_grade": "safe",
@@ -513,7 +513,7 @@
   {
    "repo_full_name": "EveryInc/hands-on-deck",
    "path": null,
-   "stars": 224,
+   "stars": 225,
    "description": "Agent-native PowerPoint manipulation — one CLI lets AI agents inspect, edit, create, and verify .pptx files through atomic JSON patches. Packaged as an Agent Skill.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -523,7 +523,7 @@
   {
    "repo_full_name": "Arinin77/image2editable-ppt",
    "path": null,
-   "stars": 218,
+   "stars": 219,
    "description": "A Codex skill that rebuilds images, diagrams and paper figures into element-level editable PowerPoint, with attributed examples and visual checks.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -533,7 +533,7 @@
   {
    "repo_full_name": "wwe-dog/ppt-image2-editable-rebuild",
    "path": null,
-   "stars": 207,
+   "stars": 208,
    "description": "一个基于截图/参考图重建可编辑 PPT 的 Codex skill。先用 image2/imagegen 生成单页视觉参考图，再以局部截图保留复杂插图、图标、地图等视觉资产，同时用 PPT 文本框和形状重建标题、正文、卡片、箭头、标签、结论条等可编辑元素。",
    "kind": "pptx",
    "security_grade": "safe",
@@ -551,6 +551,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "oil-oil/oil-slide",
+   "path": null,
+   "stars": 193,
+   "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+   "kind": "pptx",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "jinwyp/open-ppt-skill",
    "path": null,
    "stars": 181,
@@ -565,16 +575,6 @@
    "path": null,
    "stars": 175,
    "description": "A Codex Skill for converting Beamer PDFs into editable PowerPoint decks with native equations.",
-   "kind": "pptx",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "oil-oil/oil-slide",
-   "path": null,
-   "stars": 173,
-   "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
    "kind": "pptx",
    "security_grade": "safe",
    "language": "Python",
@@ -613,18 +613,8 @@
   {
    "repo_full_name": "gnuhpc/ppt-master-plus",
    "path": null,
-   "stars": 118,
+   "stars": 119,
    "description": "PPT Master Plus skill: editable PPTX generation, beautification, speaker notes, live preview, and templates",
-   "kind": "pptx",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "siril9/presentation-skill",
-   "path": null,
-   "stars": 114,
-   "description": "MIT-licensed agent skill and Codex plugin for content-led, editable PowerPoint decks. Rebuild from JSON; native charts, tables, and rendered visual QA.",
    "kind": "pptx",
    "security_grade": "safe",
    "language": "Python",
@@ -633,12 +623,22 @@
   {
    "repo_full_name": "dminghao12-dotcom/bluewhite-ppt-skills",
    "path": null,
-   "stars": 106,
+   "stars": 117,
    "description": null,
    "kind": "pptx",
    "security_grade": "safe",
    "language": "Python",
    "license": "NOASSERTION"
+  },
+  {
+   "repo_full_name": "siril9/presentation-skill",
+   "path": null,
+   "stars": 113,
+   "description": "MIT-licensed agent skill and Codex plugin for content-led, editable PowerPoint decks. Rebuild from JSON; native charts, tables, and rendered visual QA.",
+   "kind": "pptx",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
   },
   {
    "repo_full_name": "Hasasasa/html-to-editable-pptx",
@@ -663,7 +663,7 @@
   {
    "repo_full_name": "123zhaozheng/SlideForge",
    "path": null,
-   "stars": 96,
+   "stars": 97,
    "description": "Turn documents, ideas, or flat AI slides into 100% native editable PowerPoint (.pptx) decks via multi-batch AI component sheets + OOXML layered reconstruction.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -713,7 +713,7 @@
   {
    "repo_full_name": "DSY-Xueai/image2editable",
    "path": null,
-   "stars": 65,
+   "stars": 66,
    "description": "A skill tool for Codex and Claude Code that converts images, PDFs, and image-based PPTX files into editable PowerPoint presentations.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -731,6 +731,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "huashu996/PPT-Framework-Skill",
+   "path": null,
+   "stars": 60,
+   "description": "将参考图或研究内容制作成原生可编辑 PowerPoint 学术框图的 Codex 技能。 | A Codex skill for creating editable academic diagrams in PowerPoint from reference images or research content.",
+   "kind": "pptx",
+   "security_grade": "safe",
+   "language": "PowerShell",
+   "license": null
+  },
+  {
    "repo_full_name": "qybaihe/codex-ppt",
    "path": null,
    "stars": 59,
@@ -739,16 +749,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "huashu996/PPT-Framework-Skill",
-   "path": null,
-   "stars": 58,
-   "description": "将参考图或研究内容制作成原生可编辑 PowerPoint 学术框图的 Codex 技能。 | A Codex skill for creating editable academic diagrams in PowerPoint from reference images or research content.",
-   "kind": "pptx",
-   "security_grade": "safe",
-   "language": "PowerShell",
-   "license": null
   },
   {
    "repo_full_name": "wiltonesten-web/codeximage-to-editable-ppt-v1",
@@ -823,7 +823,7 @@
   {
    "repo_full_name": "2slides/mcp-2slides",
    "path": null,
-   "stars": 34,
+   "stars": 35,
    "description": "The MCP Server for 2slides. AI agent for PPT/Presentation/Slides generation.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -1081,6 +1081,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "CoraEJones/research_ppt_skill",
+   "path": null,
+   "stars": 8,
+   "description": null,
+   "kind": "pptx",
+   "security_grade": "unknown",
+   "language": null,
+   "license": null
+  },
+  {
    "repo_full_name": "JunfengRan/PPTWork",
    "path": null,
    "stars": 8,
@@ -1095,6 +1105,16 @@
    "path": null,
    "stars": 8,
    "description": "Agent skill for creating editable PowerPoint technical route diagrams, flowcharts, and scientific instrument illustrations from images or text, using native shapes, parametric components, and Agent-guided visual review.",
+   "kind": "pptx",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "PeterKalmstrom/claude-powerpoint-skill",
+   "path": null,
+   "stars": 8,
+   "description": "Claude Code skill for building production-quality PowerPoint decks on Windows via MCP + COM automation",
    "kind": "pptx",
    "security_grade": "safe",
    "language": "Python",
@@ -1145,16 +1165,6 @@
    "path": null,
    "stars": 7,
    "description": "Review agent-made slides in the browser and export them to PowerPoint.",
-   "kind": "pptx",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "PeterKalmstrom/claude-powerpoint-skill",
-   "path": null,
-   "stars": 7,
-   "description": "Claude Code skill for building production-quality PowerPoint decks on Windows via MCP + COM automation",
    "kind": "pptx",
    "security_grade": "safe",
    "language": "Python",
@@ -1413,7 +1423,7 @@
   {
    "repo_full_name": "anthropics/skills",
    "path": "skills/pptx",
-   "stars": 203307,
+   "stars": 203791,
    "description": "Anthropic's own PowerPoint skill, from anthropics/skills: creates, reads and edits .pptx and .potx files, including templates, layouts, speaker notes and comments. In our test it made an editable deck in 2.4 minutes.",
    "kind": "pptx",
    "security_grade": "safe",
@@ -1423,7 +1433,7 @@
   {
    "repo_full_name": "ningzimu/codex-ppt-skill",
    "path": null,
-   "stars": 8326,
+   "stars": 8350,
    "description": "GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents",
    "kind": "image",
    "security_grade": "safe",
@@ -1471,6 +1481,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "jackylk/huawei-ppt-skills",
+   "path": null,
+   "stars": 6,
+   "description": null,
+   "kind": "image",
+   "security_grade": "unknown",
+   "language": "Python",
+   "license": null
+  },
+  {
    "repo_full_name": "rocsgh/ppt-zen",
    "path": null,
    "stars": 3,
@@ -1493,7 +1513,7 @@
   {
    "repo_full_name": "zarazhangrui/frontend-slides",
    "path": null,
-   "stars": 33404,
+   "stars": 33599,
    "description": "Create beautiful slides on the web using a coding agent's frontend skills",
    "kind": "html",
    "security_grade": "safe",
@@ -1503,7 +1523,7 @@
   {
    "repo_full_name": "op7418/guizang-ppt-skill",
    "path": null,
-   "stars": 30729,
+   "stars": 30804,
    "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
    "kind": "html",
    "security_grade": "safe",
@@ -1513,7 +1533,7 @@
   {
    "repo_full_name": "chuspeeism/dashi-ppt-skill",
    "path": null,
-   "stars": 11435,
+   "stars": 11473,
    "description": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
    "kind": "html",
    "security_grade": "safe",
@@ -1523,7 +1543,7 @@
   {
    "repo_full_name": "lewislulu/html-ppt-skill",
    "path": null,
-   "stars": 9292,
+   "stars": 9307,
    "description": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations",
    "kind": "html",
    "security_grade": "safe",
@@ -1553,7 +1573,7 @@
   {
    "repo_full_name": "robonuggets/marp-slides",
    "path": null,
-   "stars": 336,
+   "stars": 337,
    "description": "MARP presentation skill for Claude Code — 22 curated example decks, SVG charts, dark/light themes, dashboard components",
    "kind": "html",
    "security_grade": "safe",
@@ -1563,7 +1583,7 @@
   {
    "repo_full_name": "borjaperfra/beatdeck",
    "path": null,
-   "stars": 263,
+   "stars": 264,
    "description": "Talks as beats, not slides: a fixed 1920×1080 React stage where one click is one beat. Offline, deterministic, presenter view, and a Claude Code skill.",
    "kind": "html",
    "security_grade": "safe",
@@ -1573,7 +1593,7 @@
   {
    "repo_full_name": "mujingquan835/Dawang-ppt",
    "path": null,
-   "stars": 189,
+   "stars": 190,
    "description": "极速纯 Node 中文演示组版引擎 · Sparkline/占比/漏斗/架构等现代 Web UI 组件一键直出 · 每页 4 套零丢内容版式与 11 套配色一键切换 · 离线 Studio 工作台与原生可编辑 PPTX",
    "kind": "html",
    "security_grade": "safe",
@@ -1633,7 +1653,7 @@
   {
    "repo_full_name": "cclank/lanshu-html-ppt-templates",
    "path": null,
-   "stars": 121,
+   "stars": 122,
    "description": "20 self-contained HTML presentation templates · 226 slides · one reusable AI skill by Lanshu.",
    "kind": "html",
    "security_grade": "safe",
@@ -1643,7 +1663,7 @@
   {
    "repo_full_name": "gongnyang/awesome-html-scrolline-deck",
    "path": null,
-   "stars": 119,
+   "stars": 122,
    "description": "Scroll-driven presentation decks: one continuous timeline, beats that turn into the next, six concept packs and 80 moves.",
    "kind": "html",
    "security_grade": "safe",
@@ -1793,7 +1813,7 @@
   {
    "repo_full_name": "dakjdakd/PPT-Design-DNA",
    "path": null,
-   "stars": 30,
+   "stars": 31,
    "description": "PPT-Design-DNA is a Design-DNA-driven HTML presentation skill that turns reference images into reusable visual systems, saves them as Design Profiles, and applies those styles to high-quality presentation decks. Not a template filler, but an AI visual system designer for PPTs.",
    "kind": "html",
    "security_grade": "safe",
@@ -1851,6 +1871,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "andyqiu847-ai/high-quality-slides",
+   "path": null,
+   "stars": 17,
+   "description": "A Claude Code skill that produces presentations worth sending — research-first, narrative-driven 5-phase workflow inspired by Genspark AI Slides. ",
+   "kind": "html",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "yevvonlim/kai-presentation",
    "path": null,
    "stars": 16,
@@ -1879,16 +1909,6 @@
    "security_grade": "safe",
    "language": "HTML",
    "license": null
-  },
-  {
-   "repo_full_name": "andyqiu847-ai/high-quality-slides",
-   "path": null,
-   "stars": 15,
-   "description": "A Claude Code skill that produces presentations worth sending — research-first, narrative-driven 5-phase workflow inspired by Genspark AI Slides. ",
-   "kind": "html",
-   "security_grade": "safe",
-   "language": null,
-   "license": "MIT"
   },
   {
    "repo_full_name": "icytra/fudan-html-ppt-template",
@@ -2121,6 +2141,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "VangelisHaha/deck-stage",
+   "path": null,
+   "stars": 7,
+   "description": "让 Agent 写演示稿，让放映像发布会：HTML 演示稿的 macOS 放映壳（双屏、演讲者视图、手机遥控、投屏友好）",
+   "kind": "html",
+   "security_grade": "safe",
+   "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "severli93/moonland-deck",
    "path": null,
    "stars": 7,
@@ -2161,16 +2191,6 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "VangelisHaha/deck-stage",
-   "path": null,
-   "stars": 6,
-   "description": "让 Agent 写演示稿，让放映像发布会：HTML 演示稿的 macOS 放映壳（双屏、演讲者视图、手机遥控、投屏友好）",
-   "kind": "html",
-   "security_grade": "safe",
-   "language": "JavaScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "alohays/paper2pr",
    "path": null,
    "stars": 6,
@@ -2201,6 +2221,26 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "grunion-ai/decklet",
+   "path": null,
+   "stars": 6,
+   "description": "AI slide generator for coding agents: a Claude Code and Codex skill plus CLI that turns any content into one self-contained, editable HTML slide deck (single file, zero dependencies): 115 templates, charts, diagrams, logos, brand type roles, in-file editor, vector PDF, verified layout. Open-source alternative to PowerPoint, Gamma and Slidev.",
+   "kind": "html",
+   "security_grade": "safe",
+   "language": "HTML",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "CBRR38/learningskill-ppt-html",
+   "path": null,
+   "stars": 5,
+   "description": "这是一款skill，当用户说\"生成数学课件\"、\"帮我做数学PPT\"、\"数学幻灯片\"、\"带我学习XXX\"（数学相关）或类似表达时触发。直接生成纯 HTML/CSS/JS 数学幻灯片演示文稿，具备PPT式分页浏览、KaTeX公式渲染、交互式2D/3D可视化。不依赖任何 Python、Node.js 等运行时，生成的课件是纯静态网页文件。",
+   "kind": "html",
+   "security_grade": "unknown",
+   "language": null,
+   "license": null
+  },
+  {
    "repo_full_name": "Codagent-AI/and-scene",
    "path": null,
    "stars": 5,
@@ -2229,16 +2269,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": null
-  },
-  {
-   "repo_full_name": "grunion-ai/decklet",
-   "path": null,
-   "stars": 5,
-   "description": "AI slide generator for coding agents: a Claude Code and Codex skill plus CLI that turns any content into one self-contained, editable HTML slide deck (single file, zero dependencies): 115 templates, charts, diagrams, logos, brand type roles, in-file editor, vector PDF, verified layout. Open-source alternative to PowerPoint, Gamma and Slidev.",
-   "kind": "html",
-   "security_grade": "safe",
-   "language": "HTML",
-   "license": "MIT"
   },
   {
    "repo_full_name": "jernejk/talk-deck-template",
@@ -2303,7 +2333,7 @@
   {
    "repo_full_name": "Pikapika260214/rw-consulting-ppt",
    "path": null,
-   "stars": 575,
+   "stars": 576,
    "description": "Consulting deck skill with editable options for Codex",
    "kind": "business",
    "security_grade": "safe",
@@ -2313,7 +2343,7 @@
   {
    "repo_full_name": "likaku/Mck-ppt-design-skill",
    "path": null,
-   "stars": 358,
+   "stars": 360,
    "description": "Consulting firm-style PowerPoint design system for AI agents. 70 layout patterns, flat design, python-pptx. 麦麸风格PPT设计系统。",
    "kind": "business",
    "security_grade": "safe",
@@ -2333,7 +2363,7 @@
   {
    "repo_full_name": "kgraph57/mckinsey-style-visualization-skill",
    "path": null,
-   "stars": 189,
+   "stars": 190,
    "description": "Agent Skill that turns messy notes into rendered strategy-consulting visuals, with SVG examples and validation.",
    "kind": "business",
    "security_grade": "safe",
@@ -2353,7 +2383,7 @@
   {
    "repo_full_name": "Krocean/PPHTML-BD",
    "path": null,
-   "stars": 94,
+   "stars": 104,
    "description": "HTML-in-PPT AI agent skill: live web pages inside PowerPoint slide shows · PPT 슬라이드 쇼 안에서 웹 페이지가 그대로 움직이는 AI 스킬 (Claude Code · Codex · Gemini CLI)",
    "kind": "business",
    "security_grade": "safe",
@@ -2363,7 +2393,7 @@
   {
    "repo_full_name": "kimsh-1/deck-factory",
    "path": null,
-   "stars": 84,
+   "stars": 86,
    "description": "One line of intent → a presentation-grade, dark-editorial HTML deck. A Claude Code skill.",
    "kind": "business",
    "security_grade": "safe",
@@ -2461,6 +2491,16 @@
    "license": null
   },
   {
+   "repo_full_name": "aboutai-lab/guoqi-report-ppt-skill",
+   "path": null,
+   "stars": 5,
+   "description": "面向国央企、政企和数字化项目汇报材料的 image-first PPT 生产 Skill。",
+   "kind": "business",
+   "security_grade": "unknown",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "knorq-ai/pptx-mcp-server",
    "path": null,
    "stars": 5,
@@ -2483,7 +2523,7 @@
   {
    "repo_full_name": "hugohe3/ppt-master",
    "path": null,
-   "stars": 81773,
+   "stars": 82095,
    "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
    "kind": "convert",
    "security_grade": "safe",
@@ -2493,7 +2533,7 @@
   {
    "repo_full_name": "op7418/NanoBanana-PPT-Skills",
    "path": null,
-   "stars": 3402,
+   "stars": 3404,
    "description": "NanoBanana PPT Skills 基于 AI 自动生成高质量 PPT 图片和视频的强大工具，支持智能转场和交互式播放",
    "kind": "convert",
    "security_grade": "caution",
@@ -2503,7 +2543,7 @@
   {
    "repo_full_name": "crazyykhllc-bit/CyberPPT",
    "path": null,
-   "stars": 1969,
+   "stars": 1972,
    "description": "一个用于生成高密度、可编辑、咨询风格 PowerPoint 的 Codex Skill，支持 SCR 叙事、风格确认和 PPTX 质量检查。",
    "kind": "convert",
    "security_grade": "safe",
@@ -2513,7 +2553,7 @@
   {
    "repo_full_name": "Gabberflast/academic-pptx-skill",
    "path": null,
-   "stars": 1754,
+   "stars": 1774,
    "description": "A Claude Skill for creating academic presentations (conference talks, seminar slides, thesis defenses, grant briefings). Enforces action titles, structured argument, exhibit discipline, citation standards, and communication-first design. Works alongside Anthropic's built-in PPTX skill.",
    "kind": "convert",
    "security_grade": "safe",
@@ -2541,19 +2581,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "Faust-Donf/beamer-academic",
-   "path": null,
-   "stars": 351,
-   "description": "一键从论文生成高质量学术答辩PPT | AI-powered thesis defense slides generator | Claude Code & Codex Skill",
-   "kind": "convert",
-   "security_grade": "safe",
-   "language": "TeX",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "M1n-n9/academic-ppt-master",
    "path": null,
-   "stars": 351,
+   "stars": 353,
    "description": "Turn papers into editable academic PPTX decks",
    "kind": "convert",
    "security_grade": "safe",
@@ -2561,9 +2591,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "Faust-Donf/beamer-academic",
+   "path": null,
+   "stars": 352,
+   "description": "一键从论文生成高质量学术答辩PPT | AI-powered thesis defense slides generator | Claude Code & Codex Skill",
+   "kind": "convert",
+   "security_grade": "safe",
+   "language": "TeX",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "helloo1568/slidemuse",
    "path": null,
-   "stars": 281,
+   "stars": 284,
    "description": "将 PDF、论文、报告与笔记制作成风格统一的图片 PPT，按需还原为可编辑 PPTX。用于工作汇报、教学培训、学术分享、竞赛答辩、产品路演与创意展示。",
    "kind": "convert",
    "security_grade": "safe",
@@ -2593,7 +2633,7 @@
   {
    "repo_full_name": "deathcats4/scholar-ppt-cn",
    "path": null,
-   "stars": 65,
+   "stars": 67,
    "description": "AI academic PPT workflow skill for Codex / ChatGPT: paper-to-editable PowerPoint, planning table, mockup family, and PPTX generation.",
    "kind": "convert",
    "security_grade": "safe",
@@ -2613,7 +2653,7 @@
   {
    "repo_full_name": "hanlulong/econ-slides-skill",
    "path": null,
-   "stars": 35,
+   "stars": 37,
    "description": "Turn an economics paper into a seminar-ready Beamer talk with a timed speaker script — conference, job-market and discussant slides. Agent Skill for Claude Code & Codex.",
    "kind": "convert",
    "security_grade": "safe",
