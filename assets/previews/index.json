@@ -439,6 +439,16 @@
   "file": "SlideSpeak__slide-design-skill.gif",
   "still": "SlideSpeak__slide-design-skill.jpg"
  },
+ "SoberAming/presentation-director": {
+  "repo": "SoberAming/presentation-director",
+  "url": "https://raw.githubusercontent.com/SoberAming/presentation-director/HEAD/docs/media/pottery-powerpoint-key-pages.jpg",
+  "alt": "陶器修补夜场的两个六页稿。图中比较照片叠字、收件条件、接缝细节和加场门槛。",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 632281,
+  "file": "SoberAming__presentation-director.jpg",
+  "still": "SoberAming__presentation-director.jpg"
+ },
  "StarryKit/starry-slides": {
   "repo": "StarryKit/starry-slides",
   "url": "https://raw.githubusercontent.com/StarryKit/starry-slides/HEAD/assets/demos/event-design.gif",
