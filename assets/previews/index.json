@@ -689,6 +689,16 @@
   "file": "demoolight__academic-image-ppt.jpg",
   "still": "demoolight__academic-image-ppt.jpg"
  },
+ "eduardo-de-bastiani/slideshow-skill": {
+  "repo": "eduardo-de-bastiani/slideshow-skill",
+  "url": "https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/orbit-grid.gif",
+  "alt": "Six slides showing how a satellite reaches a higher circular orbit with two burn",
+  "score": 2.85,
+  "type": "image/gif",
+  "bytes": 238088,
+  "file": "eduardo-de-bastiani__slideshow-skill.gif",
+  "still": "eduardo-de-bastiani__slideshow-skill.jpg"
+ },
  "embabel/decker": {
   "repo": "embabel/decker",
   "url": "https://raw.githubusercontent.com/embabel/embabel-agent/main/embabel-agent-api/images/315px-Meister_der_Weltenchronik_001.jpg",
