@@ -1079,6 +1079,16 @@
   "file": "lirunjie0510__ppt-visual-reconstruction.jpg",
   "still": "lirunjie0510__ppt-visual-reconstruction.jpg"
  },
+ "lzypython/paper-framework-ppt-skill": {
+  "repo": "lzypython/paper-framework-ppt-skill",
+  "url": "https://raw.githubusercontent.com/lzypython/paper-framework-ppt-skill/HEAD/examples/agentic_rl/01_search_r1.png",
+  "alt": "Search-R1 Framework",
+  "score": 1.8,
+  "type": "image/png",
+  "bytes": 246816,
+  "file": "lzypython__paper-framework-ppt-skill.jpg",
+  "still": "lzypython__paper-framework-ppt-skill.jpg"
+ },
  "marekkirejczyk/skills": {
   "repo": "marekkirejczyk/skills",
   "url": "https://raw.githubusercontent.com/marekkirejczyk/skills/HEAD/docs/media/explain-with-video-demo.gif",
@@ -1228,6 +1238,16 @@
   "bytes": 348410,
   "file": "rocsgh__ppt-zen.jpg",
   "still": "rocsgh__ppt-zen.jpg"
+ },
+ "romanticamaj/cinematic-deck": {
+  "repo": "romanticamaj/cinematic-deck",
+  "url": "https://raw.githubusercontent.com/romanticamaj/cinematic-deck/HEAD/docs/media/title.jpg",
+  "alt": "Title card of the showcase film",
+  "score": 1.75,
+  "type": "image/jpeg",
+  "bytes": 197631,
+  "file": "romanticamaj__cinematic-deck.jpg",
+  "still": "romanticamaj__cinematic-deck.jpg"
  },
  "sharptoolbox/code-walkthrough-ppt-video": {
   "repo": "sharptoolbox/code-walkthrough-ppt-video",
