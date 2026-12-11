@@ -269,6 +269,16 @@
   "file": "IpinZhu__es-ppt-skill.jpg",
   "still": "IpinZhu__es-ppt-skill.jpg"
  },
+ "Julien339/pptx-builder-skill": {
+  "repo": "Julien339/pptx-builder-skill",
+  "url": "https://raw.githubusercontent.com/Julien339/pptx-builder-skill/HEAD/docs/demo-title-slide.png",
+  "alt": "Title slide",
+  "score": 1.9,
+  "type": "image/png",
+  "bytes": 75788,
+  "file": "Julien339__pptx-builder-skill.jpg",
+  "still": "Julien339__pptx-builder-skill.jpg"
+ },
  "JuneYaooo/gpt-image2-ppt-skills": {
   "repo": "JuneYaooo/gpt-image2-ppt-skills",
   "url": "https://raw.githubusercontent.com/JuneYaooo/gpt-image2-ppt-skills/HEAD/docs/assets/template-demo-output.jpg",
