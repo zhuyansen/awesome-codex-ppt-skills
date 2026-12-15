@@ -99,6 +99,16 @@
   "file": "Arinin77__image2editable-ppt.jpg",
   "still": "Arinin77__image2editable-ppt.jpg"
  },
+ "AshenSeeker/lit-report-ppt": {
+  "repo": "AshenSeeker/lit-report-ppt",
+  "url": "https://raw.githubusercontent.com/AshenSeeker/lit-report-ppt/HEAD/examples/02-abstract.jpg",
+  "alt": "02 摘要精读",
+  "score": -0.05,
+  "type": "image/jpeg",
+  "bytes": 193513,
+  "file": "AshenSeeker__lit-report-ppt.jpg",
+  "still": "AshenSeeker__lit-report-ppt.jpg"
+ },
  "Cennyk-learner/ppt-cinematic-animation": {
   "repo": "Cennyk-learner/ppt-cinematic-animation",
   "url": "https://raw.githubusercontent.com/Cennyk-learner/ppt-cinematic-animation/HEAD/assets/lighthouse.webp",
@@ -519,6 +529,16 @@
   "file": "YingYveltal__bento-ppt-skill.jpg",
   "still": "YingYveltal__bento-ppt-skill.jpg"
  },
+ "ZhouXing-AI/zhouxing-ppt-skill": {
+  "repo": "ZhouXing-AI/zhouxing-ppt-skill",
+  "url": "https://raw.githubusercontent.com/ZhouXing-AI/zhouxing-ppt-skill/HEAD/assets/styles/steel/previews/slide-01.webp",
+  "alt": "Steel page 1",
+  "score": -0.1,
+  "type": "image/webp",
+  "bytes": 28924,
+  "file": "ZhouXing-AI__zhouxing-ppt-skill.jpg",
+  "still": "ZhouXing-AI__zhouxing-ppt-skill.jpg"
+ },
  "addsumtech/slides_maker": {
   "repo": "addsumtech/slides_maker",
   "url": "https://slides.addsum.top/docs/assets/screenshots/preview_en_quarterly-review.png",
@@ -868,16 +888,6 @@
   "bytes": 183218,
   "file": "henryhyw__slidepoise.jpg",
   "still": "henryhyw__slidepoise.jpg"
- },
- "hugohe3/ppt-master": {
-  "repo": "hugohe3/ppt-master",
-  "url": "https://raw.githubusercontent.com/hugohe3/ppt-master/HEAD/docs/assets/screenshots/preview_pixel_breakfast_atlas.webp",
-  "alt": "Pixel art — Chinese breakfast atlas",
-  "score": 1.4,
-  "type": "image/webp",
-  "bytes": 31850,
-  "file": "hugohe3__ppt-master.jpg",
-  "still": "hugohe3__ppt-master.jpg"
  },
  "huhuhu301/ppt-image-rebuilder": {
   "repo": "huhuhu301/ppt-image-rebuilder",
