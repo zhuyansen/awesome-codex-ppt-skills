@@ -339,6 +339,16 @@
   "file": "Krocean__PPHTML-BD.gif",
   "still": "Krocean__PPHTML-BD.jpg"
  },
+ "LameGz/MemoPPT": {
+  "repo": "LameGz/MemoPPT",
+  "url": "https://raw.githubusercontent.com/LameGz/MemoPPT/HEAD/docs/assets/transfer_03_output.png",
+  "alt": "图 3：跨主题同风格真机出图《大模型推理的 KV Cache 显存墙》（PowerPoint COM 渲染）",
+  "score": 1.65,
+  "type": "image/png",
+  "bytes": 1127637,
+  "file": "LameGz__MemoPPT.jpg",
+  "still": "LameGz__MemoPPT.jpg"
+ },
  "LearnAIHubC/LearnDeck": {
   "repo": "LearnAIHubC/LearnDeck",
   "url": "https://raw.githubusercontent.com/LearnAIHubC/LearnDeck/HEAD/assets/learn-deck-cover-en.png",
@@ -1278,6 +1288,16 @@
   "bytes": 180184,
   "file": "shawnzam__keynot.jpg",
   "still": "shawnzam__keynot.jpg"
+ },
+ "shiquda/open-pptd-skill": {
+  "repo": "shiquda/open-pptd-skill",
+  "url": "https://raw.githubusercontent.com/shiquda/open-pptd-skill/HEAD/docs/images/example-yu7-pptx.png",
+  "alt": "由 PPTD 生成的小米 YU7 PPTX，在 PowerPoint 中显示可编辑幻灯片",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 757430,
+  "file": "shiquda__open-pptd-skill.jpg",
+  "still": "shiquda__open-pptd-skill.jpg"
  },
  "siril9/presentation-skill": {
   "repo": "siril9/presentation-skill",
