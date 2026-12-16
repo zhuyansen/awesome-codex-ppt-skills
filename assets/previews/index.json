@@ -1109,6 +1109,16 @@
   "file": "lirunjie0510__ppt-visual-reconstruction.jpg",
   "still": "lirunjie0510__ppt-visual-reconstruction.jpg"
  },
+ "luqiyuan630/campus-ppt-skills": {
+  "repo": "luqiyuan630/campus-ppt-skills",
+  "url": "https://raw.githubusercontent.com/luqiyuan630/campus-ppt-skills/HEAD/docs/previews/showcase.png",
+  "alt": "比较三个正项数列首次小于 0.01 的项号",
+  "score": 1.9,
+  "type": "image/png",
+  "bytes": 186882,
+  "file": "luqiyuan630__campus-ppt-skills.jpg",
+  "still": "luqiyuan630__campus-ppt-skills.jpg"
+ },
  "lzypython/paper-framework-ppt-skill": {
   "repo": "lzypython/paper-framework-ppt-skill",
   "url": "https://raw.githubusercontent.com/lzypython/paper-framework-ppt-skill/HEAD/examples/agentic_rl/01_search_r1.png",
