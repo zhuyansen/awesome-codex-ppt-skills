@@ -239,16 +239,6 @@
   "file": "Hasasasa__html-to-editable-pptx.jpg",
   "still": "Hasasasa__html-to-editable-pptx.jpg"
  },
- "HeiGeAi/HeiGe-PPT": {
-  "repo": "HeiGeAi/HeiGe-PPT",
-  "url": "https://raw.githubusercontent.com/HeiGeAi/HeiGe-PPT/HEAD/assets/previews/heige-pitch.webp",
-  "alt": "HeiGe-PPT · 演讲锻造系统",
-  "score": -0.15,
-  "type": "image/webp",
-  "bytes": 18580,
-  "file": "HeiGeAi__HeiGe-PPT.jpg",
-  "still": "HeiGeAi__HeiGe-PPT.jpg"
- },
  "HututuWorks/journal-club-ppt": {
   "repo": "HututuWorks/journal-club-ppt",
   "url": "https://raw.githubusercontent.com/HututuWorks/journal-club-ppt/HEAD/assets/readme/journal-club-ppt-banner.png",
@@ -448,6 +438,16 @@
   "bytes": 470724,
   "file": "Rich627__slides-skill.jpg",
   "still": "Rich627__slides-skill.jpg"
+ },
+ "Rimagination/easyslides": {
+  "repo": "Rimagination/easyslides",
+  "url": "https://raw.githubusercontent.com/Rimagination/easyslides/HEAD/assets/readme/previews/native-editable.webp",
+  "alt": "原生路线示例：绿色学术论文汇报，比较两幅原图，文字和版式直接构建为可编辑对象",
+  "score": 1.8,
+  "type": "image/webp",
+  "bytes": 42798,
+  "file": "Rimagination__easyslides.jpg",
+  "still": "Rimagination__easyslides.jpg"
  },
  "Ronnie2025/codex-ppt-skill": {
   "repo": "Ronnie2025/codex-ppt-skill",
