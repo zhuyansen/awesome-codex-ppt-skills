@@ -209,6 +209,16 @@
   "file": "FeeiCN__slide-writer.jpg",
   "still": "FeeiCN__slide-writer.jpg"
  },
+ "FluidForm-ai/fluiddocs-deck-builder": {
+  "repo": "FluidForm-ai/fluiddocs-deck-builder",
+  "url": "https://raw.githubusercontent.com/FluidForm-ai/fluiddocs-deck-builder/HEAD/docs/gifs/pitch-airbnb.gif",
+  "alt": "A one-line brief building an Airbnb-style pitch deck in a coding agent",
+  "score": 4.8,
+  "type": "image/gif",
+  "bytes": 3418738,
+  "file": "FluidForm-ai__fluiddocs-deck-builder.gif",
+  "still": "FluidForm-ai__fluiddocs-deck-builder.jpg"
+ },
  "GZPengyuyan/PengyuyanPPT": {
   "repo": "GZPengyuyan/PengyuyanPPT",
   "url": "https://raw.githubusercontent.com/GZPengyuyan/PengyuyanPPT/HEAD/assets/readme/tech-style-light.png",
@@ -338,6 +348,16 @@
   "bytes": 4421998,
   "file": "Krocean__PPHTML-BD.gif",
   "still": "Krocean__PPHTML-BD.jpg"
+ },
+ "LY2260879/routegraph-skill": {
+  "repo": "LY2260879/routegraph-skill",
+  "url": "https://raw.githubusercontent.com/LY2260879/routegraph-skill/HEAD/assets/examples/photonion_exterior/preview.png",
+  "alt": "Editable Photonion instrument exterior",
+  "score": 1.65,
+  "type": "image/png",
+  "bytes": 58018,
+  "file": "LY2260879__routegraph-skill.jpg",
+  "still": "LY2260879__routegraph-skill.jpg"
  },
  "LameGz/MemoPPT": {
   "repo": "LameGz/MemoPPT",
