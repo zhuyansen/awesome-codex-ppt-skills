@@ -1219,6 +1219,16 @@
   "file": "moyoo0__paper-to-latex-ppt.jpg",
   "still": "moyoo0__paper-to-latex-ppt.jpg"
  },
+ "nexu-io/codex-slides": {
+  "repo": "nexu-io/codex-slides",
+  "url": "https://raw.githubusercontent.com/nexu-io/codex-slides/HEAD/docs/assets/readme/01-home-community.png",
+  "alt": "Codex Slides home with the prompt composer, scenario shortcuts, and Community St",
+  "score": 1.6,
+  "type": "image/png",
+  "bytes": 49215,
+  "file": "nexu-io__codex-slides.jpg",
+  "still": "nexu-io__codex-slides.jpg"
+ },
  "ningzimu/codex-ppt-skill": {
   "repo": "ningzimu/codex-ppt-skill",
   "url": "https://raw.githubusercontent.com/ningzimu/codex-ppt-skill/HEAD/assets/slides_example.png",
