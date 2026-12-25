@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-让 **Codex、Claude Code 等编程 agent 做 PPT** 的开源 skill 和工具:可编辑 PPTX、图片式 PPT、网页幻灯片、咨询风、文档转 PPT。共 310 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+让 **Codex、Claude Code 等编程 agent 做 PPT** 的开源 skill 和工具:可编辑 PPTX、图片式 PPT、网页幻灯片、咨询风、文档转 PPT。共 311 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/ppt-presentation/](https://agentskillshub.top/best/ppt-presentation/)** · 每 8 小时刷新
 
@@ -29,12 +29,12 @@
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><b>🧱 综合工具与框架</b><br><sub>33 个仓库</sub><br><br><a href="https://github.com/marekkirejczyk/skills"><img src="assets/previews/marekkirejczyk__skills.gif" width="260" alt="marekkirejczyk/skills"></a><br><sub>能出多种幻灯片的大工具和多 agent 系统。</sub><br><a href="#type-general"><b>查看列表 →</b></a></td>
-<td align="center" valign="top" width="33%"><b>📝 可编辑 PPTX</b><br><sub>121 个仓库</sub><br><br><a href="https://github.com/icip-cas/PPTAgent"><img src="assets/previews/icip-cas__PPTAgent.gif" width="260" alt="icip-cas/PPTAgent"></a><br><sub>输出真正的 .pptx,能在 PowerPoint 里修改。</sub><br><a href="#type-pptx"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>📝 可编辑 PPTX</b><br><sub>122 个仓库</sub><br><br><a href="https://github.com/icip-cas/PPTAgent"><img src="assets/previews/icip-cas__PPTAgent.gif" width="260" alt="icip-cas/PPTAgent"></a><br><sub>输出真正的 .pptx,能在 PowerPoint 里修改。</sub><br><a href="#type-pptx"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🖼 图片式 PPT</b><br><sub>8 个仓库</sub><br><br><a href="https://github.com/uuoov/ppt-image-share-builder"><img src="assets/previews/uuoov__ppt-image-share-builder.gif" width="260" alt="uuoov/ppt-image-share-builder"></a><br><sub>每页是一张 AI 生成的图,好看但文字不能改。</sub><br><a href="#type-image"><b>查看列表 →</b></a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><b>🌐 网页幻灯片</b><br><sub>87 个仓库</sub><br><br><a href="https://github.com/lewislulu/html-ppt-skill"><img src="assets/previews/lewislulu__html-ppt-skill.gif" width="260" alt="lewislulu/html-ppt-skill"></a><br><sub>网页形式的幻灯片:reveal.js、Slidev、杂志风翻页。</sub><br><a href="#type-html"><b>查看列表 →</b></a></td>
-<td align="center" valign="top" width="33%"><b>💼 商务与咨询风</b><br><sub>21 个仓库</sub><br><br><a href="https://github.com/brianlee0113/hire-your-mck"><img src="assets/previews/brianlee0113__hire-your-mck.gif" width="260" alt="brianlee0113/hire-your-mck"></a><br><sub>咨询风、融资路演和工作汇报。</sub><br><a href="#type-business"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🌐 网页幻灯片</b><br><sub>86 个仓库</sub><br><br><a href="https://github.com/lewislulu/html-ppt-skill"><img src="assets/previews/lewislulu__html-ppt-skill.gif" width="260" alt="lewislulu/html-ppt-skill"></a><br><sub>网页形式的幻灯片:reveal.js、Slidev、杂志风翻页。</sub><br><a href="#type-html"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>💼 商务与咨询风</b><br><sub>22 个仓库</sub><br><br><a href="https://github.com/brianlee0113/hire-your-mck"><img src="assets/previews/brianlee0113__hire-your-mck.gif" width="260" alt="brianlee0113/hire-your-mck"></a><br><sub>咨询风、融资路演和工作汇报。</sub><br><a href="#type-business"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>📄 文档转 PPT</b><br><sub>40 个仓库</sub><br><br><a href="https://github.com/M1n-n9/academic-ppt-master"><img src="assets/previews/M1n-n9__academic-ppt-master.jpg" width="260" alt="M1n-n9/academic-ppt-master"></a><br><sub>把论文、PDF、文章、Markdown 转成幻灯片。</sub><br><a href="#type-convert"><b>查看列表 →</b></a></td>
 </tr>
 </table>
@@ -43,10 +43,10 @@
 
 - [🧪 端到端实测](#tested)
 - [🧱 综合工具与框架](#type-general) (33)
-- [📝 可编辑 PPTX](#type-pptx) (121)
+- [📝 可编辑 PPTX](#type-pptx) (122)
 - [🖼 图片式 PPT](#type-image) (8)
-- [🌐 网页幻灯片](#type-html) (87)
-- [💼 商务与咨询风](#type-business) (21)
+- [🌐 网页幻灯片](#type-html) (86)
+- [💼 商务与咨询风](#type-business) (22)
 - [📄 文档转 PPT](#type-convert) (40)
 
 ## 什么样的仓库能上榜
@@ -121,11 +121,11 @@
 |---|---:|---|---|
 | [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill) | 6.4k | GPT Image 2/2.5 提示词画廊、图像提示词库、agentic skill 和 OpenAI 图像生成/编辑 CLI | [SAFE](https://agentskillshub.top/skill/wuyoscar/GPT-Image2-Skill/) |
 | [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | 857 | Claude Code 的办公文档创建与编辑技能，支持 PPTX、DOCX、XLSX 和 PDF 自动化流程 | [SAFE](https://agentskillshub.top/skill/tfriedel/claude-office-skills/) |
-| [minhnv0807/ai-business-skills](https://github.com/minhnv0807/ai-business-skills) | 758 | 138个双语AI营销skill（69越南+69全球），适用于Claude Code、OpenCode、Codex、VS Code；含4类角色SOP及策略等。配… | [SAFE](https://agentskillshub.top/skill/minhnv0807/ai-business-skills/) |
-| [mucsbr/ppt-agent-workflow-san](https://github.com/mucsbr/ppt-agent-workflow-san) | 663 | 渐进式交互式 PPT 生成 skill | [SAFE](https://agentskillshub.top/skill/mucsbr/ppt-agent-workflow-san/) |
+| [minhnv0807/ai-business-skills](https://github.com/minhnv0807/ai-business-skills) | 760 | 138个双语AI营销skill（69越南+69全球），适用于Claude Code、OpenCode、Codex、VS Code；含4类角色SOP及策略等。配… | [SAFE](https://agentskillshub.top/skill/minhnv0807/ai-business-skills/) |
+| [mucsbr/ppt-agent-workflow-san](https://github.com/mucsbr/ppt-agent-workflow-san) | 662 | 渐进式交互式 PPT 生成 skill | [SAFE](https://agentskillshub.top/skill/mucsbr/ppt-agent-workflow-san/) |
 | [minorun365/minorun-marp-skill](https://github.com/minorun365/minorun-marp-skill) | 436 | 用于用 Marp 制作演讲幻灯片的故事、图示、设计平衡技能集，以及黑色背景主题和检查工具 | [SAFE](https://agentskillshub.top/skill/minorun365/minorun-marp-skill/) |
-| [epoko77-ai/design-diversity](https://github.com/epoko77-ai/design-diversity) | 389 | 解决AI同质化的100套设计：60 .pptx+30网页+10HTML演示，含Claude Code design-pick skill，基于Opus 5.5 | [SAFE](https://agentskillshub.top/skill/epoko77-ai/design-diversity/) |
-| [thePlannerIvan/planners-board](https://github.com/thePlannerIvan/planners-board) | 251 | Planner's Board（原 planners-ppt-hell 全面升级）：通用商业视觉画布、图表/架构图换肤插槽与可编辑 PPTX/PDF 交付 | [SAFE](https://agentskillshub.top/skill/thePlannerIvan/planners-board/) |
+| [epoko77-ai/design-diversity](https://github.com/epoko77-ai/design-diversity) | 390 | 解决AI同质化的100套设计：60 .pptx+30网页+10HTML演示，含Claude Code design-pick skill，基于Opus 5.5 | [SAFE](https://agentskillshub.top/skill/epoko77-ai/design-diversity/) |
+| [thePlannerIvan/planners-board](https://github.com/thePlannerIvan/planners-board) | 252 | Planner's Board（原 planners-ppt-hell 全面升级）：通用商业视觉画布、图表/架构图换肤插槽与可编辑 PPTX/PDF 交付 | [SAFE](https://agentskillshub.top/skill/thePlannerIvan/planners-board/) |
 | [matteoantoci/google-slides-mcp](https://github.com/matteoantoci/google-slides-mcp) | 189 | 让 AI agent 创建、读取和编辑 Google Slides 的 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/matteoantoci/google-slides-mcp/) |
 | [rsrohan99/presenter](https://github.com/rsrohan99/presenter) | 187 | 多智能体 AI 工具，可创建带配音的演示文稿 | [SAFE](https://agentskillshub.top/skill/rsrohan99/presenter/) |
 | [marekkirejczyk/skills](https://github.com/marekkirejczyk/skills) | 186 | Agent skills：repo-presentation 将代码库转为入职幻灯片，可作为 Claude Code 插件或用 npx skills 安装。 | [SAFE](https://agentskillshub.top/skill/marekkirejczyk/skills/) |
@@ -175,21 +175,21 @@
 | [JuneYaooo/gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) | 1.6k | 将任意 .pptx 复刻为自己的演示文稿：OpenAI gpt-image-2 模仿版式，你提供内容。含 10 套风格。Claude Code / OpenC… | [SAFE](https://agentskillshub.top/skill/JuneYaooo/gpt-image2-ppt-skills/) |
 | [nexu-io/codex-slides](https://github.com/nexu-io/codex-slides) | 1.0k | Codex内开源AI幻灯片工作室，全画布图像，并行渲染4-5分钟生成10+页，实时查看调研至导出PDF/PPTX全流程，浏览器优先、免API密钥、项目持久化。 | [SAFE](https://agentskillshub.top/skill/nexu-io/codex-slides/) |
 | [sunbigfly/ppt-agent-skills](https://github.com/sunbigfly/ppt-agent-skills) | 937 | 代码驱动的演示文稿生成框架，像构建软件工程一样生成演示文稿。 | [SAFE](https://agentskillshub.top/skill/sunbigfly/ppt-agent-skills/) |
-| [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) | 758 | 在 Codex / Claude Code 中，将论文、代码和文档转为可演示、原生可编辑的 PPTX，支持原生图表、公式、演讲者备注、点击构建动画，并经独立… | [SAFE](https://agentskillshub.top/skill/addsumtech/slides_maker/) |
+| [addsumtech/slides_maker](https://github.com/addsumtech/slides_maker) | 768 | 在 Codex / Claude Code 中，将论文、代码和文档转为可演示、原生可编辑的 PPTX，支持原生图表、公式、演讲者备注、点击构建动画，并经独立… | [SAFE](https://agentskillshub.top/skill/addsumtech/slides_maker/) |
 | [zhouwei713/luobo-ppt](https://github.com/zhouwei713/luobo-ppt) | 568 | 生成和美化可编辑原生 PPT 的 Agent Skill | [SAFE](https://agentskillshub.top/skill/zhouwei713/luobo-ppt/) |
-| [sunchaokun/PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) | 559 | 面向 OpenCode/Claude Code/Codex 的 PPT 设计 skill，支持 Build Mode、AI 生图和可编辑 PPTX，涵盖需求分… | [SAFE](https://agentskillshub.top/skill/sunchaokun/PPT-Design-Skill/) |
+| [sunchaokun/PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) | 561 | 面向 OpenCode/Claude Code/Codex 的 PPT 设计 skill，支持 Build Mode、AI 生图和可编辑 PPTX，涵盖需求分… | [SAFE](https://agentskillshub.top/skill/sunchaokun/PPT-Design-Skill/) |
 | [AI272/speaker](https://github.com/AI272/speaker) | 483 | Speaker 是学术演示 Codex skill：读取 real.pptx，结合文本提取、PPTX解析、逐页渲染、OCR和视觉检查生成讲稿，并写入Power… | [SAFE](https://agentskillshub.top/skill/AI272/speaker/) |
 | [hustcer/pptx-nova](https://github.com/hustcer/pptx-nova) | 382 | PowerPoint，面向 agent。创建、编辑、翻译和改造可编辑演示文稿，支持 DeckKit 设计系统、模板工作流和视觉质检，由 xdoc 驱动。 | [SAFE](https://agentskillshub.top/skill/hustcer/pptx-nova/) |
 | [barun-saha/slide-deck-ai](https://github.com/barun-saha/slide-deck-ai) | 380 | 与 AI 协作制作 PowerPoint 幻灯片演示文稿 | [SAFE](https://agentskillshub.top/skill/barun-saha/slide-deck-ai/) |
-| [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide) | 353 | 面向agent的AI幻灯片生成器：先出整套图片设计稿，再重建为可编辑HTML和原生PPTX，支持3:4小红书图文，网页版 slide.oiloil.org | [SAFE](https://agentskillshub.top/skill/oil-oil/oil-slide/) |
+| [oil-oil/oil-slide](https://github.com/oil-oil/oil-slide) | 354 | 面向agent的AI幻灯片生成器：先出整套图片设计稿，再重建为可编辑HTML和原生PPTX，支持3:4小红书图文，网页版 slide.oiloil.org | [SAFE](https://agentskillshub.top/skill/oil-oil/oil-slide/) |
 | [zouchenzhen/thesis-defense-pptx-skill](https://github.com/zouchenzhen/thesis-defense-pptx-skill) | 294 | Codex / Claude skill：从论文 PDF 或 LaTeX 生成可编辑答辩 PPTX，保留 PowerPoint 模板风格 | [SAFE](https://agentskillshub.top/skill/zouchenzhen/thesis-defense-pptx-skill/) |
-| [dminghao12-dotcom/bluewhite-ppt-skills](https://github.com/dminghao12-dotcom/bluewhite-ppt-skills) | 289 | 蓝白学术风 PPT 技能包：research-ppt-skill 用于学术汇报，dachuang-ppt 用于比赛与项目答辩，支持模板套用与讲稿生成。 | [SAFE](https://agentskillshub.top/skill/dminghao12-dotcom/bluewhite-ppt-skills/) |
+| [dminghao12-dotcom/bluewhite-ppt-skills](https://github.com/dminghao12-dotcom/bluewhite-ppt-skills) | 293 | 蓝白学术风 PPT 技能包：research-ppt-skill 用于学术汇报，dachuang-ppt 用于比赛与项目答辩，支持模板套用与讲稿生成。 | [SAFE](https://agentskillshub.top/skill/dminghao12-dotcom/bluewhite-ppt-skills/) |
 | [Akxan/ppt-agent-skill](https://github.com/Akxan/ppt-agent-skill) | 279 | AI演示文稿生成器，支持26种风格和18种图表；Claude Code Skill将一句话生成HTML和可编辑PPTX演示文稿 | [SAFE](https://agentskillshub.top/skill/Akxan/ppt-agent-skill/) |
 | [EveryInc/hands-on-deck](https://github.com/EveryInc/hands-on-deck) | 226 | 面向 agent 的 PowerPoint 操作工具：通过 CLI 和原子 JSON 补丁检查、编辑、创建并验证 .pptx 文件，以 Agent Skill… | [SAFE](https://agentskillshub.top/skill/EveryInc/hands-on-deck/) |
 | [wwe-dog/ppt-image2-editable-rebuild](https://github.com/wwe-dog/ppt-image2-editable-rebuild) | 210 | 基于截图/参考图重建可编辑PPT的Codex skill：用image2/imagegen生成参考图，以局部截图保留视觉资产并重建可编辑元素。 | [SAFE](https://agentskillshub.top/skill/wwe-dog/ppt-image2-editable-rebuild/) |
 | [w1163222589-coder/slide-image-to-editable-pptx](https://github.com/w1163222589-coder/slide-image-to-editable-pptx) | 200 | 将幻灯片截图转换为可编辑 PowerPoint 演示文稿的 Codex skill。 | [SAFE](https://agentskillshub.top/skill/w1163222589-coder/slide-image-to-editable-pptx/) |
 | [jinwyp/open-ppt-skill](https://github.com/jinwyp/open-ppt-skill) | 191 | Slides Skill：让 AI Agent 生成可编辑 PPTD、PPTX，并配备本地浏览器编辑器 | [SAFE](https://agentskillshub.top/skill/jinwyp/open-ppt-skill/) |
-| [Arinin77/image2editable-ppt](https://github.com/Arinin77/image2editable-ppt) | 187 | 一个 Codex skill，将图像、示意图和论文图表重建为元素级可编辑的 PowerPoint，附带注明来源的示例和视觉检查。 | [SAFE](https://agentskillshub.top/skill/Arinin77/image2editable-ppt/) |
+| [Arinin77/image2editable-ppt](https://github.com/Arinin77/image2editable-ppt) | 190 | 一个 Codex skill，将图像、示意图和论文图表重建为元素级可编辑的 PowerPoint，附带注明来源的示例和视觉检查。 | [SAFE](https://agentskillshub.top/skill/Arinin77/image2editable-ppt/) |
 | [xdmlxdml/beamer2pptx](https://github.com/xdmlxdml/beamer2pptx) | 161 | 将 Beamer PDF 转换为含原生公式的可编辑 PowerPoint 演示文稿的 Codex Skill。 | [SAFE](https://agentskillshub.top/skill/xdmlxdml/beamer2pptx/) |
 | [knight6669/knight-imagetopptx-skill](https://github.com/knight6669/knight-imagetopptx-skill) | 142 | 将语义幻灯片图像转换为可编辑 PPTX 的 Codex skill | [SAFE](https://agentskillshub.top/skill/knight6669/knight-imagetopptx-skill/) |
 | [Noi1r/powerpoint-skill](https://github.com/Noi1r/powerpoint-skill) | 138 | 用于创建 PowerPoint (.pptx) 演示文稿的 AI coding assistant skill，支持原生 OMML、LaTeX 公式及 Gra… | [SAFE](https://agentskillshub.top/skill/Noi1r/powerpoint-skill/) |
@@ -209,7 +209,7 @@
 | [qybaihe/codex-ppt](https://github.com/qybaihe/codex-ppt) | 60 | Codex PPT 是用于制作16:9演示文稿的 Codex skill，支持图片模式和可编辑PPTX模式：先生成幻灯片图片，再重建为可编辑文字和可移动图层。 | [SAFE](https://agentskillshub.top/skill/qybaihe/codex-ppt/) |
 | [wiltonesten-web/codeximage-to-editable-ppt-v1](https://github.com/wiltonesten-web/codeximage-to-editable-ppt-v1) | 57 | 用于将图片型 PPT/PPTX 幻灯片重建为可编辑 PowerPoint 文稿的 Codex skill | [CAUTION](https://agentskillshub.top/skill/wiltonesten-web/codeximage-to-editable-ppt-v1/) |
 | [riteouschris-max/journal-club-ppt](https://github.com/riteouschris-max/journal-club-ppt) | 53 | 可复用 skill：根据研究论文制作清晰、基于证据的文献研讨会演示文稿。 | [SAFE](https://agentskillshub.top/skill/riteouschris-max/journal-club-ppt/) |
-| [opitaru-sys/deck-dna](https://github.com/opitaru-sys/deck-dna) | 52 | 一个 Claude skill，制作匹配真实设计师演示文稿的 PPTX：提取设计 DNA、测算文字量、渲染质检闭环。 | [SAFE](https://agentskillshub.top/skill/opitaru-sys/deck-dna/) |
+| [opitaru-sys/deck-dna](https://github.com/opitaru-sys/deck-dna) | 51 | 一个 Claude skill，制作匹配真实设计师演示文稿的 PPTX：提取设计 DNA、测算文字量、渲染质检闭环。 | [SAFE](https://agentskillshub.top/skill/opitaru-sys/deck-dna/) |
 | [TianLin0509/img2ppt-lite](https://github.com/TianLin0509/img2ppt-lite) | 49 | 将幻灯片示意图转为可编辑PPTX：原生文本、可拖动语义精灵和修复背景，适用于Claude Code、Codex及任意CLI agent的Agent-as-VL… | [SAFE](https://agentskillshub.top/skill/TianLin0509/img2ppt-lite/) |
 | [ewkzcz/bili-2-ppt](https://github.com/ewkzcz/bili-2-ppt) | 47 | bili-2-ppt：将 B 站视频转换为学习笔记、PPT 等格式文档的 skill | [SAFE](https://agentskillshub.top/skill/ewkzcz/bili-2-ppt/) |
 | [HututuWorks/sci-diagram-pptx](https://github.com/HututuWorks/sci-diagram-pptx) | 42 | 将科学框架、机制和流程图重构为原生可编辑 PowerPoint，为 Codex 提供基于来源、失败即停的 QA。 | [CAUTION](https://agentskillshub.top/skill/HututuWorks/sci-diagram-pptx/) |
@@ -217,13 +217,14 @@
 | [zairuilab/consulting-deck](https://github.com/zairuilab/consulting-deck) | 39 | 将复杂资料转为证据可追溯、版式稳妥、原生可编辑的 McKinsey 风格 PowerPoint，含45个语义页面契约和经验证的图表数据。 | [SAFE](https://agentskillshub.top/skill/zairuilab/consulting-deck/) |
 | [2slides/mcp-2slides](https://github.com/2slides/mcp-2slides) | 36 | 2slides 的 MCP Server，用于生成 PPT、演示文稿和幻灯片的 AI agent | [SAFE](https://agentskillshub.top/skill/2slides/mcp-2slides/) |
 | [bvb6417/ppt-studio](https://github.com/bvb6417/ppt-studio) | 35 | 科研风AI-PPT，固化Claude审美，参考公开科研风PPT排版 | [SAFE](https://agentskillshub.top/skill/bvb6417/ppt-studio/) |
+| [CoraEJones/research_ppt_skill](https://github.com/CoraEJones/research_ppt_skill) | 33 | 科研组会 PPT 制作 skill，一页讲清一件事，将页面收成图、公式和底部结论，支持 GIF 过程演示并可指定中英文。 | [SAFE](https://agentskillshub.top/skill/CoraEJones/research_ppt_skill/) |
 | [liustack/pptwise](https://github.com/liustack/pptwise) | 33 | pptwise 根据 AI 指定内容在本机生成可编辑 PPT，支持 Agent skill 和 DSH 插件，无需账号或 API key。 | [SAFE](https://agentskillshub.top/skill/liustack/pptwise/) |
-| [CoraEJones/research_ppt_skill](https://github.com/CoraEJones/research_ppt_skill) | 32 | 科研组会 PPT 制作 skill，一页讲清一件事，将页面收成图、公式和底部结论，支持 GIF 过程演示并可指定中英文。 | [SAFE](https://agentskillshub.top/skill/CoraEJones/research_ppt_skill/) |
 | [LameGz/MemoPPT](https://github.com/LameGz/MemoPPT) | 31 | 基于 Hermes 的自学习 Agent 转 PPT 套件：支持复用 HTML+SVG 模板、可信复用本地图库与知识库，生成原生可编辑 PPTX。 | [SAFE](https://agentskillshub.top/skill/LameGz/MemoPPT/) |
 | [zsc58/ustc-ppt-template](https://github.com/zsc58/ustc-ppt-template) | 31 | USTC 中国科学技术大学蓝色学术 PPT 模版，15页骨架、跳转导航、LaTeX公式管线、Claude Code skills | [UNSAFE](https://agentskillshub.top/skill/zsc58/ustc-ppt-template/) |
 | [jiadizhunine/deepPPT](https://github.com/jiadizhunine/deepPPT) | 29 | 面向学术演示文稿的研究型 PowerPoint 生成与质量检查 skill | [CAUTION](https://agentskillshub.top/skill/jiadizhunine/deepPPT/) |
 | [gonta223/japanese-corporate-pptx-skill](https://github.com/gonta223/japanese-corporate-pptx-skill) | 28 | Japanese Corporate PPTX Agent Skill：制作日本企业风格可编辑PowerPoint一页图，含15种布局。 | [SAFE](https://agentskillshub.top/skill/gonta223/japanese-corporate-pptx-skill/) |
 | [LearnAIHubC/LearnDeck](https://github.com/LearnAIHubC/LearnDeck) | 26 | LearnDeck：适用于 Codex 的 AI PPT 生成器，可将主题、笔记、课程资料和大纲转换为可编辑的 PowerPoint 演示文稿。 | [SAFE](https://agentskillshub.top/skill/LearnAIHubC/LearnDeck/) |
+| [Nigmat-future/sci-vector](https://github.com/Nigmat-future/sci-vector) | 26 | 从画作中拖出抗体。根据图片、论文或一句话在 PowerPoint 中制作可编辑的科研插图。Python CLI + Codex skill。 | [SAFE](https://agentskillshub.top/skill/Nigmat-future/sci-vector/) |
 | [ziqihe10-droid/shuike-pptskill](https://github.com/ziqihe10-droid/shuike-pptskill) | 26 | 用 Claude Code 输入课题，自动生成PPT和演讲稿，含图表与多种版式风格。 | [SAFE](https://agentskillshub.top/skill/ziqihe10-droid/shuike-pptskill/) |
 | [Mr-Q526/PPTMaker-skill](https://github.com/Mr-Q526/PPTMaker-skill) | 25 | 根据主题或文稿生成结构化 PPT，支持自然语言修改页面和组件并导出可编辑 PPT。 | [SAFE](https://agentskillshub.top/skill/Mr-Q526/PPTMaker-skill/) |
 | [mathruffian-dot/soil-motion-deck](https://github.com/mathruffian-dot/soil-motion-deck) | 22 | SOIL 教学演示文稿与解说动画：一次制作，生成关键页嵌入动画的 .pptx 和配音字幕解说视频（Claude Code skill） | [SAFE](https://agentskillshub.top/skill/mathruffian-dot/soil-motion-deck/) |
@@ -235,38 +236,39 @@
 | [vedraut/slidesage](https://github.com/vedraut/slidesage) | 14 | 不依赖特定 Agent 的 skill，通过叙事与教学设计生成静态 .pptx 演示文稿，兼容任意 LLM。 | [SAFE](https://agentskillshub.top/skill/vedraut/slidesage/) |
 | [Changhooo/ppt-image-redraw-skill](https://github.com/Changhooo/ppt-image-redraw-skill) | 12 | 用于根据科研图表重绘经保真度检查的可编辑 PowerPoint 的 Codex skill | [SAFE](https://agentskillshub.top/skill/Changhooo/ppt-image-redraw-skill/) |
 | [LY2260879/routegraph-skill](https://github.com/LY2260879/routegraph-skill) | 12 | Agent skill：从图片或文本创建可编辑 PowerPoint 技术路线图、流程图与科研插图，含类 Visio 组件模板库、原生绑定连接线和视觉检查。 | [SAFE](https://agentskillshub.top/skill/LY2260879/routegraph-skill/) |
+| [PeterKalmstrom/claude-powerpoint-skill](https://github.com/PeterKalmstrom/claude-powerpoint-skill) | 12 | 用于在 Windows 上通过 MCP + COM 自动化构建高质量 PowerPoint 演示文稿的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/PeterKalmstrom/claude-powerpoint-skill/) |
 | [algerchen2024/image-to-editable-pptx](https://github.com/algerchen2024/image-to-editable-pptx) | 12 | ChatGPT skill+可移植的PageIR/PptxGenJS工作流，将扁平幻灯片图像还原为可编辑PowerPoint文件。 | [SAFE](https://agentskillshub.top/skill/algerchen2024/image-to-editable-pptx/) |
 | [artifact-kit/html-to-pptx-skill](https://github.com/artifact-kit/html-to-pptx-skill) | 12 | 教 agent 使用 @artifact-kit/pptxgenjs-jsx 将 HTML 页面转换为可下载、可编辑的 PowerPoint 演示文稿 | [SAFE](https://agentskillshub.top/skill/artifact-kit/html-to-pptx-skill/) |
 | [dacnay816y62-hub/FANTASY-ppt-1](https://github.com/dacnay816y62-hub/FANTASY-ppt-1) | 12 | 用于概念方案预演的 PPT skill | [SAFE](https://agentskillshub.top/skill/dacnay816y62-hub/FANTASY-ppt-1/) |
 | [tangonho/iml-pptx](https://github.com/tangonho/iml-pptx) | 12 | Claude Code 的 Codex 可编辑 PPTX skill：将PPT图重建为可编辑 PowerPoint，需 gpt-image-2 密钥。 | [SAFE](https://agentskillshub.top/skill/tangonho/iml-pptx/) |
-| [PeterKalmstrom/claude-powerpoint-skill](https://github.com/PeterKalmstrom/claude-powerpoint-skill) | 11 | 用于在 Windows 上通过 MCP + COM 自动化构建高质量 PowerPoint 演示文稿的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/PeterKalmstrom/claude-powerpoint-skill/) |
+| [bruc3van/bruce-pptx-generator](https://github.com/bruc3van/bruce-pptx-generator) | 11 | 为 AI 编程 Agent 设计的 PPT 生成 skill，支持 openclaw 按需用代码生成 PowerPoint 演示文稿。 | [SAFE](https://agentskillshub.top/skill/bruc3van/bruce-pptx-generator/) |
 | [marcozhou26/one-slide](https://github.com/marcozhou26/one-slide) | 11 | 单页 PowerPoint skill，将简略或完整输入转为来源可追溯、可编辑的专业幻灯片。 | [SAFE](https://agentskillshub.top/skill/marcozhou26/one-slide/) |
 | [Aham-AIAPP/aham-ppt](https://github.com/Aham-AIAPP/aham-ppt) | 10 | AI PPT 制作 skill，提供参数化版式库，生成规范、可编辑的 .pptx | [SAFE](https://agentskillshub.top/skill/Aham-AIAPP/aham-ppt/) |
+| [Cennyk-learner/ppt-cinematic-animation](https://github.com/Cennyk-learner/ppt-cinematic-animation) | 10 | 将静态 PowerPoint 幻灯片转换为可编辑动画幻灯片，支持照片级画面、循环 GIF、原生动画和 Morph。 | [SAFE](https://agentskillshub.top/skill/Cennyk-learner/ppt-cinematic-animation/) |
 | [YingYveltal/bento-ppt-skill](https://github.com/YingYveltal/bento-ppt-skill) | 10 | 将主题转为 Bento Grid 风格 16:9 SVG 幻灯片的 Claude Code skill，支持 HTML 预览和可编辑 PowerPoint 导出 | [SAFE](https://agentskillshub.top/skill/YingYveltal/bento-ppt-skill/) |
-| [bruc3van/bruce-pptx-generator](https://github.com/bruc3van/bruce-pptx-generator) | 10 | 为 AI 编程 Agent 设计的 PPT 生成 skill，支持 openclaw 按需用代码生成 PowerPoint 演示文稿。 | [SAFE](https://agentskillshub.top/skill/bruc3van/bruce-pptx-generator/) |
 | [fredliu168/html_to_editable_ppt_skill](https://github.com/fredliu168/html_to_editable_ppt_skill) | 10 | 将 HTML 页面转换为可编辑 PPT 的 skill | [SAFE](https://agentskillshub.top/skill/fredliu168/html_to_editable_ppt_skill/) |
-| [Cennyk-learner/ppt-cinematic-animation](https://github.com/Cennyk-learner/ppt-cinematic-animation) | 9 | 将静态 PowerPoint 幻灯片转换为可编辑动画幻灯片，支持照片级画面、循环 GIF、原生动画和 Morph。 | [SAFE](https://agentskillshub.top/skill/Cennyk-learner/ppt-cinematic-animation/) |
 | [lzypython/paper-framework-ppt-skill](https://github.com/lzypython/paper-framework-ppt-skill) | 9 | 面向 AI Agent 的论文框架图生成 Skill，可根据论文 Method 或 method.tex 自动生成原生可编辑的 .pptx。 | [SAFE](https://agentskillshub.top/skill/lzypython/paper-framework-ppt-skill/) |
 | [Angel-Gril/Kimi-PPT-Skills](https://github.com/Angel-Gril/Kimi-PPT-Skills) | 8 | 非官方 Kimi Slides 演示文稿 AI Agent Skill：一键创建、编辑、复刻并导出 PPTD + PPTX 成品，内置本地在线编辑器 | [SAFE](https://agentskillshub.top/skill/Angel-Gril/Kimi-PPT-Skills/) |
 | [INK-Q/paper-seminar-deck](https://github.com/INK-Q/paper-seminar-deck) | 8 | 本地用Claude Code (Opus)制作学术论文研讨会幻灯片(.pptx+.pdf)的Agent Skill，支持自定义模板、校徽及450 DPI公式图 | [CAUTION](https://agentskillshub.top/skill/INK-Q/paper-seminar-deck/) |
 | [JunfengRan/PPTWork](https://github.com/JunfengRan/PPTWork) | 8 | PPTWork提供两个便携的Anthropic风格skill，供AI agent在兼容SKILL.md frontmatter约定的宿主中规划、制作和导出Po… | [SAFE](https://agentskillshub.top/skill/JunfengRan/PPTWork/) |
+| [SoberAming/presentation-director](https://github.com/SoberAming/presentation-director) | 8 | PPT 视觉总监，用于可编辑 PowerPoint 演示文稿的 agent skill | [SAFE](https://agentskillshub.top/skill/SoberAming/presentation-director/) |
 | [billLiao/PPT-Design-Skill](https://github.com/billLiao/PPT-Design-Skill) | 8 | 融合多种PPT设计风格，直接生成PPT文件，而非HTML。 | [SAFE](https://agentskillshub.top/skill/billLiao/PPT-Design-Skill/) |
 | [eluckydog/ppt-scene-graph](https://github.com/eluckydog/ppt-scene-graph) | 8 | PowerPoint场景图：从PPTX提取布局数据，AI agent解析位置、关系和模式，提供边界框与z-order。基于python-pptx，MIT许可。 | [SAFE](https://agentskillshub.top/skill/eluckydog/ppt-scene-graph/) |
 | [luohui1/PDDPPT](https://github.com/luohui1/PDDPPT) | 8 | 双模式 3D 旗舰与科研原生可编辑 PPTX 引擎及 AI Agent Skill | [SAFE](https://agentskillshub.top/skill/luohui1/PDDPPT/) |
 | [siddharthrath1999/pptx-native](https://github.com/siddharthrath1999/pptx-native) | 8 | PPTX Native：Gemini 和 Google Antigravity 的 skill，可将单行请求转为可编辑的 PowerPoint 演示文稿。 | [SAFE](https://agentskillshub.top/skill/siddharthrath1999/pptx-native/) |
 | [Brusdeylins/ppt-skill](https://github.com/Brusdeylins/ppt-skill) | 7 | 面向 LLM agent 的确定性 PowerPoint（PPTX）工具：pptc CLI，支持模板感知创建编辑及原子化、模式校验操作 | [SAFE](https://agentskillshub.top/skill/Brusdeylins/ppt-skill/) |
 | [Categorytyy/ppt-master](https://github.com/Categorytyy/ppt-master) | 7 | ppt skill | [SAFE](https://agentskillshub.top/skill/Categorytyy/ppt-master/) |
+| [HututuWorks/journal-club-ppt](https://github.com/HututuWorks/journal-club-ppt) | 7 | 用于根据研究PDF制作可编辑文献研讨会演示文稿的 Codex skill，含证据核查、四个主题和一个PPTX文件。 | [SAFE](https://agentskillshub.top/skill/HututuWorks/journal-club-ppt/) |
 | [JamieJustTang/svg2pptx-skill](https://github.com/JamieJustTang/svg2pptx-skill) | 7 | 将扁平的 AI 生成 SVG 转为可编辑的原生 PowerPoint（DrawingML），并导出为 PDF/Keynote/Slides。一个命令；适合 a… | [SAFE](https://agentskillshub.top/skill/JamieJustTang/svg2pptx-skill/) |
 | [LiGonghao3/jnu-academic-skills](https://github.com/LiGonghao3/jnu-academic-skills) | 7 | 暨南大学学术技能与模板：支持组会答辩可编辑PPT(5套官方模板)与本科毕业/课程论文LaTeX排版，兼容Claude Code与Codex，不用AI直接下载。 | [SAFE](https://agentskillshub.top/skill/LiGonghao3/jnu-academic-skills/) |
 | [MiiKiyoshi/html-mcp-web](https://github.com/MiiKiyoshi/html-mcp-web) | 7 | 在浏览器中审阅 agent 制作的幻灯片，并导出为 PowerPoint。 | [SAFE](https://agentskillshub.top/skill/MiiKiyoshi/html-mcp-web/) |
-| [SoberAming/presentation-director](https://github.com/SoberAming/presentation-director) | 7 | PPT 视觉总监，用于可编辑 PowerPoint 演示文稿的 agent skill | [SAFE](https://agentskillshub.top/skill/SoberAming/presentation-director/) |
 | [astro-koko/ppt-lai](https://github.com/astro-koko/ppt-lai) | 7 | 生成和翻新千禧年风格演示稿的 AI Skill。 | [SAFE](https://agentskillshub.top/skill/astro-koko/ppt-lai/) |
 | [shiquda/open-pptd-skill](https://github.com/shiquda/open-pptd-skill) | 7 | 离线 agent skill 与 Rust 编译器，将 PPTD YAML 与可编辑 .pptx 双向编译，支持 LaTeX 公式与矢量图形，无需浏览器和云端 | [SAFE](https://agentskillshub.top/skill/shiquda/open-pptd-skill/) |
 | [xiongwenhao112/ppt-template-fill](https://github.com/xiongwenhao112/ppt-template-fill) | 7 | Agent skill：使用自己的 PPTX 模板生成演示文稿，支持保持布局且无需占位符的模板 | [SAFE](https://agentskillshub.top/skill/xiongwenhao112/ppt-template-fill/) |
 | [Delicious-Cao/Delicious-PPT](https://github.com/Delicious-Cao/Delicious-PPT) | 6 | 可配置的 PPT 制作与改稿 Skill：询问用途、时长和风格，支持授课、汇报、答辩与阅读，提供 ChatGPT 和 DeepSeek 版本。 | [SAFE](https://agentskillshub.top/skill/Delicious-Cao/Delicious-PPT/) |
 | [Enei7/ppt-rebuild-skills](https://github.com/Enei7/ppt-rebuild-skills) | 6 | 将 PDF 幻灯片转换为可编辑 PPTX，支持原生 Office Math、校准公式与文本对齐及精确源图裁剪。自包含 Codex skill。 | [SAFE](https://agentskillshub.top/skill/Enei7/ppt-rebuild-skills/) |
-| [HututuWorks/journal-club-ppt](https://github.com/HututuWorks/journal-club-ppt) | 6 | 用于根据研究PDF制作可编辑文献研讨会演示文稿的 Codex skill，含证据核查、四个主题和一个PPTX文件。 | [SAFE](https://agentskillshub.top/skill/HututuWorks/journal-club-ppt/) |
 | [Meyt1n/web-to-editable-slides](https://github.com/Meyt1n/web-to-editable-slides) | 6 | 从网页版大纲和逐页参考图重建可编辑PPT的中文Skill，含imagegen流程、交接规范、检查脚本和虚构示例。 | [SAFE](https://agentskillshub.top/skill/Meyt1n/web-to-editable-slides/) |
+| [Rich627/slides-skill](https://github.com/Rich627/slides-skill) | 6 | Agent skill（Claude Code/Codex/Cursor），根据JSON规范生成可编辑.pptx，含15种幻灯片类型、7种主题和视觉QA循环 | [SAFE](https://agentskillshub.top/skill/Rich627/slides-skill/) |
 | [chenyu896235554-boop/lapian-storyboard](https://github.com/chenyu896235554-boop/lapian-storyboard) | 6 | Codex skill：视频拉片、分镜抽帧与横版故事板PPT生成 | [SAFE](https://agentskillshub.top/skill/chenyu896235554-boop/lapian-storyboard/) |
 | [gzimmerdev/consulting-slide-skill](https://github.com/gzimmerdev/consulting-slide-skill) | 6 | 根据数据生成完整可编辑咨询风格 PowerPoint 幻灯片的 Claude skill（支持 Claude Code 和 Claude Desktop） | [SAFE](https://agentskillshub.top/skill/gzimmerdev/consulting-slide-skill/) |
 | [huhuhu301/ppt-image-rebuilder](https://github.com/huhuhu301/ppt-image-rebuilder) | 6 | 用于将参考图重建为可编辑原生 PowerPoint 幻灯片的 Codex 插件，由 BDSmart Artificial Intelligence Group… | [SAFE](https://agentskillshub.top/skill/huhuhu301/ppt-image-rebuilder/) |
@@ -278,7 +280,6 @@
 | [Julien339/pptx-builder-skill](https://github.com/Julien339/pptx-builder-skill) | 5 | Claude Code skill：用 HTML 设计幻灯片，编译为真正可编辑的 PowerPoint (python-pptx + Playwright) | [SAFE](https://agentskillshub.top/skill/Julien339/pptx-builder-skill/) |
 | [Kevinyyy1/image-to-editable-pptx-v2](https://github.com/Kevinyyy1/image-to-editable-pptx-v2) | 5 | 用于将幻灯片图像重建为高保真、原生可编辑 PowerPoint 文件的 Codex skill，支持场景分解和脚本优先质量检查。 | [SAFE](https://agentskillshub.top/skill/Kevinyyy1/image-to-editable-pptx-v2/) |
 | [Liuguanyi2125/editable-pptx-skill](https://github.com/Liuguanyi2125/editable-pptx-skill) | 5 | 生成分层可编辑 PowerPoint 的 Codex/Claude skill 与 Node.js 工具集 | [SAFE](https://agentskillshub.top/skill/Liuguanyi2125/editable-pptx-skill/) |
-| [Rich627/slides-skill](https://github.com/Rich627/slides-skill) | 5 | Agent skill（Claude Code/Codex/Cursor），根据JSON规范生成可编辑.pptx，含15种幻灯片类型、7种主题和视觉QA循环 | [SAFE](https://agentskillshub.top/skill/Rich627/slides-skill/) |
 | [concertoy/glissando](https://github.com/concertoy/glissando) | 5 | 用代码构建幻灯片，供 AI agent 使用。 | [SAFE](https://agentskillshub.top/skill/concertoy/glissando/) |
 | [gtoxlili/deckforge](https://github.com/gtoxlili/deckforge) | 5 | deckforge — agent 可安装并调用的 PPT 生成 CLI | [UNSAFE](https://agentskillshub.top/skill/gtoxlili/deckforge/) |
 | [jeonghun-app/pptx-deck-skill](https://github.com/jeonghun-app/pptx-deck-skill) | 5 | 按组织自有设计（品牌配置与公司模板）构建原生可编辑 PowerPoint 演示文稿的 Agent skills，支持规划、渲染与布局 QA。 | [SAFE](https://agentskillshub.top/skill/jeonghun-app/pptx-deck-skill/) |
@@ -286,7 +287,7 @@
 | [khalil-wu/academic-image-to-editable-ppt](https://github.com/khalil-wu/academic-image-to-editable-ppt) | 5 | 名为 academic-image-to-editable-ppt 的 skill | [SAFE](https://agentskillshub.top/skill/khalil-wu/academic-image-to-editable-ppt/) |
 | [przntperfect/prznt-deck](https://github.com/przntperfect/prznt-deck) | 5 | 基于 Prznt Perfect 设计系统构建可编辑 PPT，将内容转化为规范的 .pptx。 | [SAFE](https://agentskillshub.top/skill/przntperfect/prznt-deck/) |
 | [xuboboo/apple-keynote-ppt](https://github.com/xuboboo/apple-keynote-ppt) | 5 | 苹果发布会风格PPT生成Skill，Agent Skills格式，兼容WorkBuddy/ZCode/Claude Code，含14种版式与双道QA。 | [SAFE](https://agentskillshub.top/skill/xuboboo/apple-keynote-ppt/) |
-| [pptx](https://github.com/anthropics/skills/tree/HEAD/skills/pptx) | 所在仓库 anthropics/skills: 211.6k | Anthropic's own PowerPoint skill, from anthropics/skills: creates, reads and edits .pptx and .potx files, including templates, layouts, speaker notes… | [SAFE](https://agentskillshub.top/skill/anthropics/skills/) |
+| [pptx](https://github.com/anthropics/skills/tree/HEAD/skills/pptx) | 所在仓库 anthropics/skills: 212.2k | Anthropic's own PowerPoint skill, from anthropics/skills: creates, reads and edits .pptx and .potx files, including templates, layouts, speaker notes… | [SAFE](https://agentskillshub.top/skill/anthropics/skills/) |
 
 <a id="type-image"></a>
 ## 🖼 图片式 PPT
@@ -331,8 +332,8 @@
 | [ryanbbrown/revealjs-skill](https://github.com/ryanbbrown/revealjs-skill) | 429 | 用于制作 reveal.js 演示文稿的 Claude Code skill | [SAFE](https://agentskillshub.top/skill/ryanbbrown/revealjs-skill/) |
 | [robonuggets/marp-slides](https://github.com/robonuggets/marp-slides) | 336 | Claude Code 的 MARP 演示 skill：22 个示例、SVG 图表、明暗主题、仪表盘组件 | [SAFE](https://agentskillshub.top/skill/robonuggets/marp-slides/) |
 | [borjaperfra/beatdeck](https://github.com/borjaperfra/beatdeck) | 270 | 演讲按节拍而非幻灯片：固定1920×1080 React舞台，一次点击一个节拍，支持离线、确定性、演讲者视图和Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/borjaperfra/beatdeck/) |
-| [cclank/lanshu-html-ppt-templates](https://github.com/cclank/lanshu-html-ppt-templates) | 202 | 20个独立HTML演示模板·226张幻灯片·Lanshu的可复用AI skill | [SAFE](https://agentskillshub.top/skill/cclank/lanshu-html-ppt-templates/) |
-| [mujingquan835/Dawang-ppt](https://github.com/mujingquan835/Dawang-ppt) | 196 | Dawang-PPT：内容驱动的中文演示 skill，支持场景规划、风格构图、浏览器编辑和 PPTX 导出（实验版） | [SAFE](https://agentskillshub.top/skill/mujingquan835/Dawang-ppt/) |
+| [cclank/lanshu-html-ppt-templates](https://github.com/cclank/lanshu-html-ppt-templates) | 213 | 20个独立HTML演示模板·226张幻灯片·Lanshu的可复用AI skill | [SAFE](https://agentskillshub.top/skill/cclank/lanshu-html-ppt-templates/) |
+| [mujingquan835/Dawang-ppt](https://github.com/mujingquan835/Dawang-ppt) | 195 | Dawang-PPT：内容驱动的中文演示 skill，支持场景规划、风格构图、浏览器编辑和 PPTX 导出（实验版） | [SAFE](https://agentskillshub.top/skill/mujingquan835/Dawang-ppt/) |
 | [daniel-style/magic-slide](https://github.com/daniel-style/magic-slide) | 170 | 生成独立 HTML 演示文稿，支持流畅的 Magic Move 风格幻灯片过渡。 | [SAFE](https://agentskillshub.top/skill/daniel-style/magic-slide/) |
 | [hassaanua01-cpu/build-html-ppt-skill](https://github.com/hassaanua01-cpu/build-html-ppt-skill) | 163 | 构建 HTML PPT Skill：适配受众的幻灯片与演讲者备注模板 | [SAFE](https://agentskillshub.top/skill/hassaanua01-cpu/build-html-ppt-skill/) |
 | [code-on-sunday/slide-deck-generator](https://github.com/code-on-sunday/slide-deck-generator) | 153 | 为 coding agents 提供的 AI skill，使用 React + Vite + Framer Motion 创建可用于生产的浏览器演示文稿幻灯片 | [SAFE](https://agentskillshub.top/skill/code-on-sunday/slide-deck-generator/) |
@@ -345,8 +346,8 @@
 | [eduardo-de-bastiani/slideshow-skill](https://github.com/eduardo-de-bastiani/slideshow-skill) | 76 | 用于构建和修改自包含 HTML 幻灯片以供离线演示的 agent skill。 | [SAFE](https://agentskillshub.top/skill/eduardo-de-bastiani/slideshow-skill/) |
 | [pakco77/pakco-html](https://github.com/pakco77/pakco-html) | 76 | 60+种风格，演示与纵向页面，taste 图文，复制 Prompt | [SAFE](https://agentskillshub.top/skill/pakco77/pakco-html/) |
 | [arifszn/slide-wright](https://github.com/arifszn/slide-wright) | 75 | 使用 AI agent skill 生成 reveal.js 幻灯片，每次提示采用新设计。 | [SAFE](https://agentskillshub.top/skill/arifszn/slide-wright/) |
+| [ZhouXing-AI/zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill) | 65 | 5 套面向 AI agent 的演示主题：中英文可编辑离线 HTML 幻灯片，支持配图替换与 PDF 下载。 | [SAFE](https://agentskillshub.top/skill/ZhouXing-AI/zhouxing-ppt-skill/) |
 | [kaisersong/slide-creator](https://github.com/kaisersong/slide-creator) | 65 | 用于 AI 规划、风格探索并导出 PPTX 的 HTML 演示文稿生成 Claude Code skill | [SAFE](https://agentskillshub.top/skill/kaisersong/slide-creator/) |
-| [ZhouXing-AI/zhouxing-ppt-skill](https://github.com/ZhouXing-AI/zhouxing-ppt-skill) | 61 | 5 套面向 AI agent 的演示主题：中英文可编辑离线 HTML 幻灯片，支持配图替换与 PDF 下载。 | [SAFE](https://agentskillshub.top/skill/ZhouXing-AI/zhouxing-ppt-skill/) |
 | [glukicov/slideops](https://github.com/glukicov/slideops) | 53 | 将代码仓库转换为幻灯片，并提示何时与代码不一致 | [SAFE](https://agentskillshub.top/skill/glukicov/slideops/) |
 | [SlideSpeak/slide-design-skill](https://github.com/SlideSpeak/slide-design-skill) | 52 | AI演示引擎：描述内容与风格，生成HTML幻灯片；Agent skill：npx skills add SlideSpeak/slide-design-ski… | [SAFE](https://agentskillshub.top/skill/SlideSpeak/slide-design-skill/) |
 | [whiteg2030-alt/BWC-XIXI-PPT-HTML](https://github.com/whiteg2030-alt/BWC-XIXI-PPT-HTML) | 49 | 细瘦风格PPT，HTML形式，内置白无常原创字体，可免费商用。调用此skill生成HTML和PPT两份，PPT文字可修改。 | [SAFE](https://agentskillshub.top/skill/whiteg2030-alt/BWC-XIXI-PPT-HTML/) |
@@ -355,8 +356,8 @@
 | [sharptoolbox/consulting-html-ppt](https://github.com/sharptoolbox/consulting-html-ppt) | 41 | 咨询风格 HTML + SVG 演示页生成 skill：McKinsey/BCG 风格、三形态判定、双模板库、ECharts | [SAFE](https://agentskillshub.top/skill/sharptoolbox/consulting-html-ppt/) |
 | [nghiahsgs/skills-slides](https://github.com/nghiahsgs/skills-slides) | 38 | 5万多个独特 HTML 演示设计。零依赖。拒绝 AI 垃圾风。Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/nghiahsgs/skills-slides/) |
 | [keanu77/htmlpptskill](https://github.com/keanu77/htmlpptskill) | 37 | reveal.js Agent Skill：离线、QR、PPTX/PDF；Claude Code、Codex CLI、Gemini CLI、Grok Build | [SAFE](https://agentskillshub.top/skill/keanu77/htmlpptskill/) |
-| [zhenwusw/orca-ppt-skill](https://github.com/zhenwusw/orca-ppt-skill) | 34 | orca-ppt-skill：供 AI Agent（Claude Code）生成页间连续运动的 HTML 演示稿，浏览器直接播放。 | [SAFE](https://agentskillshub.top/skill/zhenwusw/orca-ppt-skill/) |
-| [FluidForm-ai/fluiddocs-deck-builder](https://github.com/FluidForm-ai/fluiddocs-deck-builder) | 33 | 面向 Claude Code 的类型正确、品牌感知 HTML 幻灯片构建工具，用于路演、销售、发布、主题演讲和全员大会，支持导入 PDF 和 PPTX。 | [SAFE](https://agentskillshub.top/skill/FluidForm-ai/fluiddocs-deck-builder/) |
+| [zhenwusw/orca-ppt-skill](https://github.com/zhenwusw/orca-ppt-skill) | 35 | orca-ppt-skill：供 AI Agent（Claude Code）生成页间连续运动的 HTML 演示稿，浏览器直接播放。 | [SAFE](https://agentskillshub.top/skill/zhenwusw/orca-ppt-skill/) |
+| [FluidForm-ai/fluiddocs-deck-builder](https://github.com/FluidForm-ai/fluiddocs-deck-builder) | 34 | 面向 Claude Code 的类型正确、品牌感知 HTML 幻灯片构建工具，用于路演、销售、发布、主题演讲和全员大会，支持导入 PDF 和 PPTX。 | [SAFE](https://agentskillshub.top/skill/FluidForm-ai/fluiddocs-deck-builder/) |
 | [dososo/blcaptain-ppt-skill](https://github.com/dososo/blcaptain-ppt-skill) | 33 | AI 原生单文件 HTML 演示 skill：7 套设计体系视觉风格，机器强制执行 WCAG、间距、32 维审计与反伪造规则，零依赖。 | [SAFE](https://agentskillshub.top/skill/dososo/blcaptain-ppt-skill/) |
 | [dakjdakd/PPT-Design-DNA](https://github.com/dakjdakd/PPT-Design-DNA) | 31 | PPT-Design-DNA：将参考图转为可复用视觉系统，保存为 Design Profiles，并应用于 HTML 演示文稿的 skill。 | [SAFE](https://agentskillshub.top/skill/dakjdakd/PPT-Design-DNA/) |
 | [alchaincyf/huashu-slide-codex](https://github.com/alchaincyf/huashu-slide-codex) | 25 | Codex 专用 AI 视觉素材制作 skill：幻灯片、微信封面及 Bilibili/YouTube 缩略图，使用内置 image_gen | [SAFE](https://agentskillshub.top/skill/alchaincyf/huashu-slide-codex/) |
@@ -364,10 +365,10 @@
 | [andyqiu847-ai/high-quality-slides](https://github.com/andyqiu847-ai/high-quality-slides) | 23 | Claude Code skill，采用研究优先、叙事驱动的5阶段流程制作演示文稿，灵感来自 Genspark AI Slides。 | [SAFE](https://agentskillshub.top/skill/andyqiu847-ai/high-quality-slides/) |
 | [xiaoli1999/li-talk-skills](https://github.com/xiaoli1999/li-talk-skills) | 23 | AI演讲课件 Skill，支持在线编辑、16种风格、一句话生成，兼容 Claude Code、Codex、Cursor、DeepSeek、WorkBuddy等 | [SAFE](https://agentskillshub.top/skill/xiaoli1999/li-talk-skills/) |
 | [lqshow/neon-slides](https://github.com/lqshow/neon-slides) | 20 | 将任意大纲转换为霓虹暗色 HTML 幻灯片的 Claude skill，用于技术直播和落地页。 | [SAFE](https://agentskillshub.top/skill/lqshow/neon-slides/) |
+| [tjxj/dsh-wanghong-handwritten-ppt](https://github.com/tjxj/dsh-wanghong-handwritten-ppt) | 19 | 王虹学术手写风 PPT Skill for DeepSeek Harness，Notability 风格 HTML 幻灯片和 PNG 导出 | [SAFE](https://agentskillshub.top/skill/tjxj/dsh-wanghong-handwritten-ppt/) |
 | [KeyboardMaestro/cinematic-presentation-skill](https://github.com/KeyboardMaestro/cinematic-presentation-skill) | 18 | 将主题、论文、研究文件或 URL 转化为附带来源、演讲备注和逼真封面视频的电影感网页幻灯片，适用于 Codex 和 Claude Code。 | [SAFE](https://agentskillshub.top/skill/KeyboardMaestro/cinematic-presentation-skill/) |
 | [masaki39/marp-mcp](https://github.com/masaki39/marp-mcp) | 18 | 让 AI agents 通过结构化工具创建和编辑 Marp 幻灯片的 MCP server。 | [SAFE](https://agentskillshub.top/skill/masaki39/marp-mcp/) |
-| [tjxj/dsh-wanghong-handwritten-ppt](https://github.com/tjxj/dsh-wanghong-handwritten-ppt) | 18 | 王虹学术手写风 PPT Skill for DeepSeek Harness，Notability 风格 HTML 幻灯片和 PNG 导出 | [SAFE](https://agentskillshub.top/skill/tjxj/dsh-wanghong-handwritten-ppt/) |
-| [young920/gz-ppt-skill](https://github.com/young920/gz-ppt-skill) | 17 | 归藏 PPT Skill（研究学习用） | [SAFE](https://agentskillshub.top/skill/young920/gz-ppt-skill/) |
+| [young920/gz-ppt-skill](https://github.com/young920/gz-ppt-skill) | 18 | 归藏 PPT Skill（研究学习用） | [SAFE](https://agentskillshub.top/skill/young920/gz-ppt-skill/) |
 | [icytra/fudan-html-ppt-template](https://github.com/icytra/fudan-html-ppt-template) | 16 | 复旦大学 PPT 模板 skill | [SAFE](https://agentskillshub.top/skill/icytra/fudan-html-ppt-template/) |
 | [yevvonlim/kai-presentation](https://github.com/yevvonlim/kai-presentation) | 16 | Claude Code 的 KAI HTML 演示文稿设计 skill | [SAFE](https://agentskillshub.top/skill/yevvonlim/kai-presentation/) |
 | [BigSweetPotatoStudio/ai-ppt-tutorial](https://github.com/BigSweetPotatoStudio/ai-ppt-tutorial) | 15 | Claude Code AI PPT 教程 | [SAFE](https://agentskillshub.top/skill/BigSweetPotatoStudio/ai-ppt-tutorial/) |
@@ -395,7 +396,6 @@
 | [joelbarmettlerUZH/slidev-mcp](https://github.com/joelbarmettlerUZH/slidev-mcp) | 8 | 用于生成、渲染和托管 Slidev 演示文稿的 MCP 服务器 | [SAFE](https://agentskillshub.top/skill/joelbarmettlerUZH/slidev-mcp/) |
 | [sharptoolbox/code-walkthrough-ppt-video](https://github.com/sharptoolbox/code-walkthrough-ppt-video) | 8 | 从源代码生成产品讲解 HTML PPT 或中文视频的 Agent Skill | [SAFE](https://agentskillshub.top/skill/sharptoolbox/code-walkthrough-ppt-video/) |
 | [voidful/Slider](https://github.com/voidful/Slider) | 8 | 将研究论文转为证据可溯源演讲的 Agent skill：单个 HTML 文件，带演讲备注、计时器，支持手机查看下一页。 | [SAFE](https://agentskillshub.top/skill/voidful/Slider/) |
-| [AgentiaPT/vela-slides](https://github.com/AgentiaPT/vela-slides) | 7 | Vela Slides - AI 演示文稿应用和 Agent Skill | [SAFE](https://agentskillshub.top/skill/AgentiaPT/vela-slides/) |
 | [VangelisHaha/deck-stage](https://github.com/VangelisHaha/deck-stage) | 7 | Agent 写演示稿，macOS HTML 演示放映壳，支持双屏、演讲者视图、手机遥控和投屏 | [SAFE](https://agentskillshub.top/skill/VangelisHaha/deck-stage/) |
 | [grunion-ai/decklet](https://github.com/grunion-ai/decklet) | 7 | Claude Code、Codex 的 skill/CLI：将内容生成单文件、零依赖的可编辑 HTML 幻灯片，含115个模板、图表、图示、编辑器和矢量PDF。 | [SAFE](https://agentskillshub.top/skill/grunion-ai/decklet/) |
 | [severli93/moonland-deck](https://github.com/severli93/moonland-deck) | 7 | Dopamine-Swiss HTML 演示文稿设计系统——Claude skill | [SAFE](https://agentskillshub.top/skill/severli93/moonland-deck/) |
@@ -430,7 +430,7 @@
 | [likaku/Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) | 381 | 面向 AI agent 的咨询公司风格 PowerPoint 设计系统，含 70 种布局模式，扁平设计，基于 python-pptx。 | [SAFE](https://agentskillshub.top/skill/likaku/Mck-ppt-design-skill/) |
 | [Ronnie2025/codex-ppt-skill](https://github.com/Ronnie2025/codex-ppt-skill) | 228 | 中文 toB 商业汇报的 Codex PPT 生图、元素重组与 SVG 拆解工作流 | [SAFE](https://agentskillshub.top/skill/Ronnie2025/codex-ppt-skill/) |
 | [Krocean/PPHTML-BD](https://github.com/Krocean/PPHTML-BD) | 212 | PowerPoint 幻灯片中实时运行现代网页的 AI skill（Claude Code、Codex、Gemini CLI，Edge WebView2） | [SAFE](https://agentskillshub.top/skill/Krocean/PPHTML-BD/) |
-| [kgraph57/mckinsey-style-visualization-skill](https://github.com/kgraph57/mckinsey-style-visualization-skill) | 210 | 将杂乱笔记转为战略咨询视觉图，提供 SVG 示例和验证的 skill | [SAFE](https://agentskillshub.top/skill/kgraph57/mckinsey-style-visualization-skill/) |
+| [kgraph57/mckinsey-style-visualization-skill](https://github.com/kgraph57/mckinsey-style-visualization-skill) | 211 | 将杂乱笔记转为战略咨询视觉图，提供 SVG 示例和验证的 skill | [SAFE](https://agentskillshub.top/skill/kgraph57/mckinsey-style-visualization-skill/) |
 | [SenseTime-Copilot/raccoon-ppt-skill](https://github.com/SenseTime-Copilot/raccoon-ppt-skill) | 147 | 为 OpenClaw 提供远程 PPT 生成 skill，支持创建、续接任务、轮询和下载。 | [SAFE](https://agentskillshub.top/skill/SenseTime-Copilot/raccoon-ppt-skill/) |
 | [kimsh-1/deck-factory](https://github.com/kimsh-1/deck-factory) | 88 | 一行意图 → 一份演示级深色编辑风 HTML 演示文稿。Claude Code skill。 | [SAFE](https://agentskillshub.top/skill/kimsh-1/deck-factory/) |
 | [abxxvrv/spacex-ppt-skill](https://github.com/abxxvrv/spacex-ppt-skill) | 33 | 用于生成 SpaceX 路演风格演示文稿的 AI skill，支持导出 PDF 和 PNG。 | [SAFE](https://agentskillshub.top/skill/abxxvrv/spacex-ppt-skill/) |
@@ -442,6 +442,7 @@
 | [YuanMouJun/yuanmou-ppt-skill](https://github.com/YuanMouJun/yuanmou-ppt-skill) | 7 | AI生成PPT与图片/截图/PDF转可编辑PPTX skill，支持Trae/Qoder/OpenClaw/Claude Code/Codex/Cursor | [SAFE](https://agentskillshub.top/skill/YuanMouJun/yuanmou-ppt-skill/) |
 | [hunkim/slide-skill](https://github.com/hunkim/slide-skill) | 7 | 让 Claude/Codex 制作易读幻灯片的 agent skill：每页一个要点、Death by PowerPoint 原则、发布前检查清单。无需密钥和… | [SAFE](https://agentskillshub.top/skill/hunkim/slide-skill/) |
 | [marcusnelson/presentation-writing-claude-skill](https://github.com/marcusnelson/presentation-writing-claude-skill) | 7 | 用于撰写有说服力演示文稿的 Claude skill，将笔记、文档和数据转为逐页叙事大纲，适用于路演、董事会演示、主题演讲和销售会议，注重论证结构和故事叙述，… | [SAFE](https://agentskillshub.top/skill/marcusnelson/presentation-writing-claude-skill/) |
+| [a1271981054/human-craft-ppt](https://github.com/a1271981054/human-craft-ppt) | 6 | Principal Human Presentation Designer & Art Director Agent Skill (v3.1) — editable .pptx, anti-left-right monoculture (N1-N8), 10 visual styles + 26… | [SAFE](https://agentskillshub.top/skill/a1271981054/human-craft-ppt/) |
 | [aboutai-lab/guoqi-report-ppt-skill](https://github.com/aboutai-lab/guoqi-report-ppt-skill) | 6 | 面向国央企、政企和数字化项目汇报材料的 image-first PPT 生产 Skill。 | [SAFE](https://agentskillshub.top/skill/aboutai-lab/guoqi-report-ppt-skill/) |
 | [knorq-ai/pptx-mcp-server](https://github.com/knorq-ai/pptx-mcp-server) | 5 | 生成 PowerPoint 演示文稿的 MCP 服务器，支持 McKinsey、Deloitte、Neutral 主题 | [SAFE](https://agentskillshub.top/skill/knorq-ai/pptx-mcp-server/) |
 | [xxxd666/special-achievement-report](https://github.com/xxxd666/special-achievement-report) | 5 | 让任何人都能做出咨询公司级的成果汇报 · 9 大方法论 · 一个 Claude 技能 Empower anyone to deliver consulting-grade presentation results · 9 methodologies · One Claude skill | [SAFE](https://agentskillshub.top/skill/xxxd666/special-achievement-report/) |
@@ -459,15 +460,15 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 86.7k | AI 将文档或主题生成 PowerPoint 演示文稿，支持原生形状、转场、动画、按需数据图表与表格、备注转音频旁白及自定义 .pptx 模板。Hugo He | [SAFE](https://agentskillshub.top/skill/hugohe3/ppt-master/) |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 86.9k | AI 将文档或主题生成 PowerPoint 演示文稿，支持原生形状、转场、动画、按需数据图表与表格、备注转音频旁白及自定义 .pptx 模板。Hugo He | [SAFE](https://agentskillshub.top/skill/hugohe3/ppt-master/) |
 | [op7418/NanoBanana-PPT-Skills](https://github.com/op7418/NanoBanana-PPT-Skills) | 3.5k | NanoBanana PPT Skills：用 AI 生成 PPT 图片和视频，支持转场和交互式播放 | [CAUTION](https://agentskillshub.top/skill/op7418/NanoBanana-PPT-Skills/) |
 | [crazyykhllc-bit/CyberPPT](https://github.com/crazyykhllc-bit/CyberPPT) | 2.0k | 生成高密度、可编辑咨询风格 PowerPoint 的 Codex Skill，支持 SCR 叙事、风格确认和 PPTX 质量检查。 | [SAFE](https://agentskillshub.top/skill/crazyykhllc-bit/CyberPPT/) |
 | [Gabberflast/academic-pptx-skill](https://github.com/Gabberflast/academic-pptx-skill) | 1.9k | Claude skill：学术演示文稿制作，规范行动标题、论证、图表和引用，强调沟通优先；支持 Anthropic 内置 PPTX skill。 | [SAFE](https://agentskillshub.top/skill/Gabberflast/academic-pptx-skill/) |
-| [irenerachel/visual-style-ppt-skill](https://github.com/irenerachel/visual-style-ppt-skill) | 405 | 【Skill】视觉风格 PPT 生成工作流 | [SAFE](https://agentskillshub.top/skill/irenerachel/visual-style-ppt-skill/) |
-| [Noi1r/beamer-skill](https://github.com/Noi1r/beamer-skill) | 395 | 用于创建、编译、审阅和完善学术 Beamer LaTeX 演示文稿的 Claude Code skill，涵盖质量评分、教学审阅和 TikZ 检查等流程。 | [SAFE](https://agentskillshub.top/skill/Noi1r/beamer-skill/) |
-| [M1n-n9/academic-ppt-master](https://github.com/M1n-n9/academic-ppt-master) | 386 | 将论文转换为可编辑的学术 PPTX 演示文稿 | [SAFE](https://agentskillshub.top/skill/M1n-n9/academic-ppt-master/) |
+| [irenerachel/visual-style-ppt-skill](https://github.com/irenerachel/visual-style-ppt-skill) | 406 | 【Skill】视觉风格 PPT 生成工作流 | [SAFE](https://agentskillshub.top/skill/irenerachel/visual-style-ppt-skill/) |
+| [Noi1r/beamer-skill](https://github.com/Noi1r/beamer-skill) | 394 | 用于创建、编译、审阅和完善学术 Beamer LaTeX 演示文稿的 Claude Code skill，涵盖质量评分、教学审阅和 TikZ 检查等流程。 | [SAFE](https://agentskillshub.top/skill/Noi1r/beamer-skill/) |
+| [M1n-n9/academic-ppt-master](https://github.com/M1n-n9/academic-ppt-master) | 387 | 将论文转换为可编辑的学术 PPTX 演示文稿 | [SAFE](https://agentskillshub.top/skill/M1n-n9/academic-ppt-master/) |
 | [Faust-Donf/beamer-academic](https://github.com/Faust-Donf/beamer-academic) | 362 | 根据论文生成学术答辩PPT，Claude Code & Codex Skill | [SAFE](https://agentskillshub.top/skill/Faust-Donf/beamer-academic/) |
-| [helloo1568/slidemuse](https://github.com/helloo1568/slidemuse) | 343 | 视觉优先的 AI PPT skill，支持4套风格，生成可编辑 PPTX，适用于竞赛、汇报、答辩、路演和课程展示 | [SAFE](https://agentskillshub.top/skill/helloo1568/slidemuse/) |
+| [helloo1568/slidemuse](https://github.com/helloo1568/slidemuse) | 344 | 视觉优先的 AI PPT skill，支持4套风格，生成可编辑 PPTX，适用于竞赛、汇报、答辩、路演和课程展示 | [SAFE](https://agentskillshub.top/skill/helloo1568/slidemuse/) |
 | [Rimagination/easyslides](https://github.com/Rimagination/easyslides) | 265 | 将论文 PDF 转成可编辑的组会 PPT、文献汇报或答辩 PPTX 幻灯片，保留原图和出处的 Agent skill。 | [SAFE](https://agentskillshub.top/skill/Rimagination/easyslides/) |
 | [vigorX777/ppt-svg-generator](https://github.com/vigorX777/ppt-svg-generator) | 265 | ppt-svg-generator 是一个 skill，可将 Markdown 转为 PPT 或 PDF，支持预设风格。 | [SAFE](https://agentskillshub.top/skill/vigorX777/ppt-svg-generator/) |
 | [fangyuanopus/literature-report-ppt-builder](https://github.com/fangyuanopus/literature-report-ppt-builder) | 129 | 用于生成学术文献报告 PPT 的开源 Codex skill | [SAFE](https://agentskillshub.top/skill/fangyuanopus/literature-report-ppt-builder/) |
@@ -475,7 +476,7 @@
 | [hanlulong/econ-slides-skill](https://github.com/hanlulong/econ-slides-skill) | 41 | 将经济学论文转为 Beamer 演示文稿，配定时讲稿，含会议、求职市场和讨论人幻灯片。适用于 Claude Code 和 Codex 的 Agent Skil… | [SAFE](https://agentskillshub.top/skill/hanlulong/econ-slides-skill/) |
 | [joeseesun/qiaomu-ppt](https://github.com/joeseesun/qiaomu-ppt) | 38 | 中文优先的演示文稿工作流：将 URL/PDF/NotebookLM/HTML Deck 转为可编辑、可验证的 PPT | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-ppt/) |
 | [wendaokeliu-sys/ppt-builder](https://github.com/wendaokeliu-sys/ppt-builder) | 29 | 用 DeepSeek 将方案、报告、手册生成可编辑 PPT 的 skill | [SAFE](https://agentskillshub.top/skill/wendaokeliu-sys/ppt-builder/) |
-| [smallSheep123/paper-skills](https://github.com/smallSheep123/paper-skills) | 25 | 学术组会汇报 PPT 的 agent skills | [SAFE](https://agentskillshub.top/skill/smallSheep123/paper-skills/) |
+| [smallSheep123/paper-skills](https://github.com/smallSheep123/paper-skills) | 26 | 学术组会汇报 PPT 的 agent skills | [SAFE](https://agentskillshub.top/skill/smallSheep123/paper-skills/) |
 | [codezzzsleep/research-ppt-skill](https://github.com/codezzzsleep/research-ppt-skill) | 22 | 研究组风格中文学术汇报PPT Skill（Agent Skill）：论文精读、文献/组会汇报与综述，生成.pptx，含排版库和渲染检查 | [SAFE](https://agentskillshub.top/skill/codezzzsleep/research-ppt-skill/) |
 | [icgma/slide-skill](https://github.com/icgma/slide-skill) | 21 | 以 SVG 为先的幻灯片生成工具包，支持智能内容规划和领域专用布局 | [SAFE](https://agentskillshub.top/skill/icgma/slide-skill/) |
 | [SHALINS428/Academic-PPT-Skill](https://github.com/SHALINS428/Academic-PPT-Skill) | 14 | 开源 skill：将论文材料整理为严谨、可编辑的学术答辩 PPT，支持规划、验证和基于来源生成幻灯片。 | [SAFE](https://agentskillshub.top/skill/SHALINS428/Academic-PPT-Skill/) |
@@ -514,4 +515,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-24。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-25。

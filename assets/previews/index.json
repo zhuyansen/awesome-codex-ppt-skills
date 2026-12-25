@@ -409,6 +409,16 @@
   "file": "MiiKiyoshi__html-mcp-web.jpg",
   "still": "MiiKiyoshi__html-mcp-web.jpg"
  },
+ "Nigmat-future/sci-vector": {
+  "repo": "Nigmat-future/sci-vector",
+  "url": "https://raw.githubusercontent.com/Nigmat-future/sci-vector/HEAD/docs/harness/recognition.gif",
+  "alt": "An original gold antibody moves away from the antigen, turns violet and returns.",
+  "score": 4.6,
+  "type": "image/gif",
+  "bytes": 1120395,
+  "file": "Nigmat-future__sci-vector.gif",
+  "still": "Nigmat-future__sci-vector.jpg"
+ },
  "NomiciAI/mbb-page-maker": {
   "repo": "NomiciAI/mbb-page-maker",
   "url": "https://raw.githubusercontent.com/NomiciAI/mbb-page-maker/HEAD/assets/media/readme/ai-erp-saas-lop.gif",
@@ -578,6 +588,16 @@
   "bytes": 28924,
   "file": "ZhouXing-AI__zhouxing-ppt-skill.jpg",
   "still": "ZhouXing-AI__zhouxing-ppt-skill.jpg"
+ },
+ "a1271981054/human-craft-ppt": {
+  "repo": "a1271981054/human-craft-ppt",
+  "url": "https://raw.githubusercontent.com/a1271981054/human-craft-ppt/HEAD/docs/showcase/01_data_dark.jpg",
+  "alt": "01 核心数据大字报：暗黑混凝土展厅电车大片 + 华夫格",
+  "score": -0.05,
+  "type": "image/jpeg",
+  "bytes": 150719,
+  "file": "a1271981054__human-craft-ppt.jpg",
+  "still": "a1271981054__human-craft-ppt.jpg"
  },
  "addsumtech/slides_maker": {
   "repo": "addsumtech/slides_maker",
