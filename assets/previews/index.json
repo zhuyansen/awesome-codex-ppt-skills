@@ -609,6 +609,16 @@
   "file": "addsumtech__slides_maker.jpg",
   "still": "addsumtech__slides_maker.jpg"
  },
+ "airoasting/slide": {
+  "repo": "airoasting/slide",
+  "url": "https://raw.githubusercontent.com/airoasting/slide/HEAD/docs/assets/og-image.png",
+  "alt": "슬라이드·차트 라이브러리 100. 프롬프트를 복사해 붙여 넣으면 AI가 슬라이드와 차트를 만들어 줍니다. 슬라이드 50종, 차트 50종.",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 862653,
+  "file": "airoasting__slide.jpg",
+  "still": "airoasting__slide.jpg"
+ },
  "algerchen2024/image-to-editable-pptx": {
   "repo": "algerchen2024/image-to-editable-pptx",
   "url": "https://raw.githubusercontent.com/algerchen2024/image-to-editable-pptx/HEAD/docs/showcase/promo-video-teaser.gif",
