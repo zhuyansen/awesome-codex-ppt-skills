@@ -39,16 +39,6 @@
   "file": "ABYR1206__claude-skill-hand-drawn-slides.jpg",
   "still": "ABYR1206__claude-skill-hand-drawn-slides.jpg"
  },
- "AIPMAndy/LivePPT": {
-  "repo": "AIPMAndy/LivePPT",
-  "url": "https://raw.githubusercontent.com/AIPMAndy/LivePPT/HEAD/skills/public/LivePPT/assets/demo.gif",
-  "alt": "LivePPT Demo",
-  "score": 4.9,
-  "type": "image/gif",
-  "bytes": 1172018,
-  "file": "AIPMAndy__LivePPT.gif",
-  "still": "AIPMAndy__LivePPT.jpg"
- },
  "AIPMAndy/PPTskill": {
   "repo": "AIPMAndy/PPTskill",
   "url": "https://raw.githubusercontent.com/AIPMAndy/PPTskill/HEAD/docs/assets/screenshots/preview_magazine_garden.png",
@@ -109,16 +99,6 @@
   "file": "AshenSeeker__lit-report-ppt.jpg",
   "still": "AshenSeeker__lit-report-ppt.jpg"
  },
- "Cennyk-learner/ppt-cinematic-animation": {
-  "repo": "Cennyk-learner/ppt-cinematic-animation",
-  "url": "https://raw.githubusercontent.com/Cennyk-learner/ppt-cinematic-animation/HEAD/assets/lighthouse.webp",
-  "alt": "灯塔演示页：雨夜光束扫过、推近、雾转场到清晨、航线画出",
-  "score": 1.75,
-  "type": "image/webp",
-  "bytes": 3715664,
-  "file": "Cennyk-learner__ppt-cinematic-animation.jpg",
-  "still": "Cennyk-learner__ppt-cinematic-animation.jpg"
- },
  "Changhooo/ppt-image-redraw-skill": {
   "repo": "Changhooo/ppt-image-redraw-skill",
   "url": "https://raw.githubusercontent.com/Changhooo/ppt-image-redraw-skill/HEAD/docs/images/02-segmentation-preview.png",
@@ -148,16 +128,6 @@
   "bytes": 1432292,
   "file": "CodingFeng101__slide-alchemy.jpg",
   "still": "CodingFeng101__slide-alchemy.jpg"
- },
- "ConnorRX56/presentation-delivery-skills": {
-  "repo": "ConnorRX56/presentation-delivery-skills",
-  "url": "https://raw.githubusercontent.com/ConnorRX56/presentation-delivery-skills/HEAD/demos/agent-skill-harness-hermes/previews/01-cover.png",
-  "alt": "Cover of the Agent, Skill, Harness, and Hermes presentation",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 48861,
-  "file": "ConnorRX56__presentation-delivery-skills.jpg",
-  "still": "ConnorRX56__presentation-delivery-skills.jpg"
  },
  "DAIBird-0/pdf2ppt_skill": {
   "repo": "DAIBird-0/pdf2ppt_skill",
@@ -309,36 +279,6 @@
   "file": "JunfengRan__PPTWork.jpg",
   "still": "JunfengRan__PPTWork.jpg"
  },
- "Kevinyyy1/image-to-editable-pptx-v2": {
-  "repo": "Kevinyyy1/image-to-editable-pptx-v2",
-  "url": "https://raw.githubusercontent.com/Kevinyyy1/image-to-editable-pptx-v2/HEAD/examples/images/example-1.png",
-  "alt": "Example 1: Brand storytelling image converted to editable PowerPoint",
-  "score": 2.0,
-  "type": "image/png",
-  "bytes": 3048368,
-  "file": "Kevinyyy1__image-to-editable-pptx-v2.jpg",
-  "still": "Kevinyyy1__image-to-editable-pptx-v2.jpg"
- },
- "KeyboardMaestro/cinematic-presentation-skill": {
-  "repo": "KeyboardMaestro/cinematic-presentation-skill",
-  "url": "https://raw.githubusercontent.com/KeyboardMaestro/cinematic-presentation-skill/HEAD/docs/k-explorer.gif",
-  "alt": "K-Explorer 실제 발표 장면. 서울 야경과 지구본이 보이는 표지에 이어 크래블 AI 기능이 펼쳐집니다.",
-  "score": 3.0,
-  "type": "image/gif",
-  "bytes": 3275191,
-  "file": "KeyboardMaestro__cinematic-presentation-skill.gif",
-  "still": "KeyboardMaestro__cinematic-presentation-skill.jpg"
- },
- "Kianzzz/zhouxing-ip-ppt": {
-  "repo": "Kianzzz/zhouxing-ip-ppt",
-  "url": "https://raw.githubusercontent.com/Kianzzz/zhouxing-ip-ppt/HEAD/docs/images/01-number-and-content.jpg",
-  "alt": "大数字与三组内容",
-  "score": -0.05,
-  "type": "image/jpeg",
-  "bytes": 167937,
-  "file": "Kianzzz__zhouxing-ip-ppt.jpg",
-  "still": "Kianzzz__zhouxing-ip-ppt.jpg"
- },
  "Krocean/PPHTML-BD": {
   "repo": "Krocean/PPHTML-BD",
   "url": "https://raw.githubusercontent.com/Krocean/PPHTML-BD/HEAD/assets/demo.gif",
@@ -348,16 +288,6 @@
   "bytes": 4421998,
   "file": "Krocean__PPHTML-BD.gif",
   "still": "Krocean__PPHTML-BD.jpg"
- },
- "LY2260879/routegraph-skill": {
-  "repo": "LY2260879/routegraph-skill",
-  "url": "https://raw.githubusercontent.com/LY2260879/routegraph-skill/HEAD/assets/examples/photonion_exterior/preview.png",
-  "alt": "Editable Photonion instrument exterior",
-  "score": 1.65,
-  "type": "image/png",
-  "bytes": 58018,
-  "file": "LY2260879__routegraph-skill.jpg",
-  "still": "LY2260879__routegraph-skill.jpg"
  },
  "LameGz/MemoPPT": {
   "repo": "LameGz/MemoPPT",
@@ -379,16 +309,6 @@
   "file": "LearnAIHubC__LearnDeck.jpg",
   "still": "LearnAIHubC__LearnDeck.jpg"
  },
- "M1n-n9/academic-ppt-master": {
-  "repo": "M1n-n9/academic-ppt-master",
-  "url": "https://raw.githubusercontent.com/M1n-n9/academic-ppt-master/HEAD/assets/previews/attention_demo_01_06.png",
-  "alt": "Attention paper deck preview, slides 1 to 6",
-  "score": 2.0,
-  "type": "image/png",
-  "bytes": 9063422,
-  "file": "M1n-n9__academic-ppt-master.jpg",
-  "still": "M1n-n9__academic-ppt-master.jpg"
- },
  "Meyt1n/web-to-editable-slides": {
   "repo": "Meyt1n/web-to-editable-slides",
   "url": "https://raw.githubusercontent.com/Meyt1n/web-to-editable-slides/HEAD/examples/auto-workshop/preview.jpg",
@@ -408,16 +328,6 @@
   "bytes": 285659,
   "file": "MiiKiyoshi__html-mcp-web.jpg",
   "still": "MiiKiyoshi__html-mcp-web.jpg"
- },
- "Nigmat-future/sci-vector": {
-  "repo": "Nigmat-future/sci-vector",
-  "url": "https://raw.githubusercontent.com/Nigmat-future/sci-vector/HEAD/docs/harness/recognition.gif",
-  "alt": "An original gold antibody moves away from the antigen, turns violet and returns.",
-  "score": 4.6,
-  "type": "image/gif",
-  "bytes": 1120395,
-  "file": "Nigmat-future__sci-vector.gif",
-  "still": "Nigmat-future__sci-vector.jpg"
  },
  "NomiciAI/mbb-page-maker": {
   "repo": "NomiciAI/mbb-page-maker",
@@ -519,16 +429,6 @@
   "file": "SlideSpeak__slide-design-skill.gif",
   "still": "SlideSpeak__slide-design-skill.jpg"
  },
- "SoberAming/presentation-director": {
-  "repo": "SoberAming/presentation-director",
-  "url": "https://raw.githubusercontent.com/SoberAming/presentation-director/HEAD/docs/media/pottery-powerpoint-key-pages.jpg",
-  "alt": "陶器修补夜场的两个六页稿。图中比较照片叠字、收件条件、接缝细节和加场门槛。",
-  "score": 0.0,
-  "type": "image/jpeg",
-  "bytes": 632281,
-  "file": "SoberAming__presentation-director.jpg",
-  "still": "SoberAming__presentation-director.jpg"
- },
  "StarryKit/starry-slides": {
   "repo": "StarryKit/starry-slides",
   "url": "https://raw.githubusercontent.com/StarryKit/starry-slides/HEAD/assets/demos/event-design.gif",
@@ -538,16 +438,6 @@
   "bytes": 2394819,
   "file": "StarryKit__starry-slides.gif",
   "still": "StarryKit__starry-slides.jpg"
- },
- "TianLin0509/img2ppt-lite": {
-  "repo": "TianLin0509/img2ppt-lite",
-  "url": "https://raw.githubusercontent.com/TianLin0509/img2ppt-lite/HEAD/docs/selftest-compare.png",
-  "alt": "selftest",
-  "score": 0.0,
-  "type": "image/png",
-  "bytes": 76230,
-  "file": "TianLin0509__img2ppt-lite.jpg",
-  "still": "TianLin0509__img2ppt-lite.jpg"
  },
  "UniUni2000/slideblocks-skill": {
   "repo": "UniUni2000/slideblocks-skill",
@@ -588,16 +478,6 @@
   "bytes": 28924,
   "file": "ZhouXing-AI__zhouxing-ppt-skill.jpg",
   "still": "ZhouXing-AI__zhouxing-ppt-skill.jpg"
- },
- "a1271981054/human-craft-ppt": {
-  "repo": "a1271981054/human-craft-ppt",
-  "url": "https://raw.githubusercontent.com/a1271981054/human-craft-ppt/HEAD/docs/showcase/01_data_dark.jpg",
-  "alt": "01 核心数据大字报：暗黑混凝土展厅电车大片 + 华夫格",
-  "score": -0.05,
-  "type": "image/jpeg",
-  "bytes": 150719,
-  "file": "a1271981054__human-craft-ppt.jpg",
-  "still": "a1271981054__human-craft-ppt.jpg"
  },
  "addsumtech/slides_maker": {
   "repo": "addsumtech/slides_maker",
@@ -699,16 +579,6 @@
   "file": "bjoern2000__deckpipe.jpg",
   "still": "bjoern2000__deckpipe.jpg"
  },
- "brianlee0113/hire-your-mck": {
-  "repo": "brianlee0113/hire-your-mck",
-  "url": "https://raw.githubusercontent.com/brianlee0113/hire-your-mck/HEAD/docs/readme/demo.gif",
-  "alt": "From a short brief to a storyline to a finished deck with its source workbook",
-  "score": 5.0,
-  "type": "image/gif",
-  "bytes": 1328119,
-  "file": "brianlee0113__hire-your-mck.gif",
-  "still": "brianlee0113__hire-your-mck.jpg"
- },
  "bvb6417/ppt-studio": {
   "repo": "bvb6417/ppt-studio",
   "url": "https://raw.githubusercontent.com/bvb6417/ppt-studio/HEAD/docs/showcase/ink_showcase_sheet.jpg",
@@ -789,16 +659,6 @@
   "file": "daniel-style__magic-slide.jpg",
   "still": "daniel-style__magic-slide.jpg"
  },
- "demoolight/academic-image-ppt": {
-  "repo": "demoolight/academic-image-ppt",
-  "url": "https://raw.githubusercontent.com/demoolight/academic-image-ppt/HEAD/skills/academic-image-ppt/assets/reference-thumbnails/readme-reference-01.png",
-  "alt": "Academic Image PPT reference gallery - rural finance style preview",
-  "score": 1.95,
-  "type": "image/png",
-  "bytes": 1863929,
-  "file": "demoolight__academic-image-ppt.jpg",
-  "still": "demoolight__academic-image-ppt.jpg"
- },
  "eduardo-de-bastiani/slideshow-skill": {
   "repo": "eduardo-de-bastiani/slideshow-skill",
   "url": "https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/orbit-grid.gif",
@@ -818,6 +678,16 @@
   "bytes": 41233,
   "file": "embabel__decker.jpg",
   "still": "embabel__decker.jpg"
+ },
+ "erdou9968/ai-report-ppt": {
+  "repo": "erdou9968/ai-report-ppt",
+  "url": "https://raw.githubusercontent.com/erdou9968/ai-report-ppt/HEAD/examples/01-literature-group-meeting/images/04-final-paper-figure-slide.png",
+  "alt": "01 大组会文献汇报 高清论文原图页",
+  "score": -0.35,
+  "type": "image/png",
+  "bytes": 716086,
+  "file": "erdou9968__ai-report-ppt.jpg",
+  "still": "erdou9968__ai-report-ppt.jpg"
  },
  "ewkzcz/bili-2-ppt": {
   "repo": "ewkzcz/bili-2-ppt",
@@ -849,16 +719,6 @@
   "file": "fengting124__paper-figure-pptx-skill.jpg",
   "still": "fengting124__paper-figure-pptx-skill.jpg"
  },
- "ficooooo/Paper2ScholarSlides": {
-  "repo": "ficooooo/Paper2ScholarSlides",
-  "url": "https://raw.githubusercontent.com/ficooooo/Paper2ScholarSlides/HEAD/assets/gallery/poster_template_preview_contact_sheet.png",
-  "alt": "Slide preview",
-  "score": 1.7,
-  "type": "image/png",
-  "bytes": 3797232,
-  "file": "ficooooo__Paper2ScholarSlides.jpg",
-  "still": "ficooooo__Paper2ScholarSlides.jpg"
- },
  "floflo11/mbb-decks": {
   "repo": "floflo11/mbb-decks",
   "url": "https://raw.githubusercontent.com/floflo11/mbb-decks/HEAD/examples/data-center-landscape/compare-agenda.png",
@@ -879,16 +739,6 @@
   "file": "glukicov__slideops.jpg",
   "still": "glukicov__slideops.jpg"
  },
- "gnipbao/knowledge-cat-ppt-skill": {
-  "repo": "gnipbao/knowledge-cat-ppt-skill",
-  "url": "https://raw.githubusercontent.com/gnipbao/knowledge-cat-ppt-skill/HEAD/docs/images/mode-native-pptx.png",
-  "alt": "Native PPTX mode preview",
-  "score": 2.0,
-  "type": "image/png",
-  "bytes": 59610,
-  "file": "gnipbao__knowledge-cat-ppt-skill.jpg",
-  "still": "gnipbao__knowledge-cat-ppt-skill.jpg"
- },
  "gnuhpc/ppt-master-plus": {
   "repo": "gnuhpc/ppt-master-plus",
   "url": "https://raw.githubusercontent.com/gnuhpc/ppt-master-plus/HEAD/assets/ppt-master-plus-cover.png",
@@ -898,16 +748,6 @@
   "bytes": 533537,
   "file": "gnuhpc__ppt-master-plus.jpg",
   "still": "gnuhpc__ppt-master-plus.jpg"
- },
- "gonta223/japanese-corporate-pptx-skill": {
-  "repo": "gonta223/japanese-corporate-pptx-skill",
-  "url": "https://raw.githubusercontent.com/gonta223/japanese-corporate-pptx-skill/HEAD/skills/japanese-corporate-pptx/assets/japanese-corporate-ponchi-layouts.png",
-  "alt": "15種類の編集可能なレイアウト",
-  "score": 0.0,
-  "type": "image/png",
-  "bytes": 629842,
-  "file": "gonta223__japanese-corporate-pptx-skill.jpg",
-  "still": "gonta223__japanese-corporate-pptx-skill.jpg"
  },
  "grunion-ai/decklet": {
   "repo": "grunion-ai/decklet",
@@ -929,16 +769,6 @@
   "file": "gzimmerdev__consulting-slide-skill.jpg",
   "still": "gzimmerdev__consulting-slide-skill.jpg"
  },
- "hanlulong/econ-slides-skill": {
-  "repo": "hanlulong/econ-slides-skill",
-  "url": "https://raw.githubusercontent.com/hanlulong/econ-slides-skill/HEAD/docs/images/sample-punchline.png",
-  "alt": "Punchline slide from an AI-built Beamer talk: the main result, one supporting he",
-  "score": 1.75,
-  "type": "image/png",
-  "bytes": 90274,
-  "file": "hanlulong__econ-slides-skill.jpg",
-  "still": "hanlulong__econ-slides-skill.jpg"
- },
  "hassaanua01-cpu/build-html-ppt-skill": {
   "repo": "hassaanua01-cpu/build-html-ppt-skill",
   "url": "https://raw.githubusercontent.com/hassaanua01-cpu/build-html-ppt-skill/HEAD/files/preview.png",
@@ -948,16 +778,6 @@
   "bytes": 221242,
   "file": "hassaanua01-cpu__build-html-ppt-skill.jpg",
   "still": "hassaanua01-cpu__build-html-ppt-skill.jpg"
- },
- "helloo1568/slidemuse": {
-  "repo": "helloo1568/slidemuse",
-  "url": "https://raw.githubusercontent.com/helloo1568/slidemuse/HEAD/showcase/preview/snowline-watch-01.webp",
-  "alt": "雪线守望：冰川、巡检人员与无人机组成的项目封面",
-  "score": -0.25,
-  "type": "image/webp",
-  "bytes": 267406,
-  "file": "helloo1568__slidemuse.jpg",
-  "still": "helloo1568__slidemuse.jpg"
  },
  "henryhyw/slidepoise": {
   "repo": "henryhyw/slidepoise",
@@ -1039,16 +859,6 @@
   "file": "jeonghun-app__pptx-deck-skill.jpg",
   "still": "jeonghun-app__pptx-deck-skill.jpg"
  },
- "jernejk/talk-deck-template": {
-  "repo": "jernejk/talk-deck-template",
-  "url": "https://raw.githubusercontent.com/jernejk/talk-deck-template/HEAD/docs/scooter.jpg",
-  "alt": "A pixel-art rider on an e-scooter at dusk while a checklist ticks off a tighter ",
-  "score": 1.9,
-  "type": "image/jpeg",
-  "bytes": 325073,
-  "file": "jernejk__talk-deck-template.jpg",
-  "still": "jernejk__talk-deck-template.jpg"
- },
  "jiadizhunine/deepPPT": {
   "repo": "jiadizhunine/deepPPT",
   "url": "https://raw.githubusercontent.com/jiadizhunine/deepPPT/HEAD/assets/previews/deepPPT_intro_zh_contact_sheet.png",
@@ -1078,16 +888,6 @@
   "bytes": 51964,
   "file": "joeseesun__qiaomu-bento-ppt.jpg",
   "still": "joeseesun__qiaomu-bento-ppt.jpg"
- },
- "johnson7788/MultiAgentPPT": {
-  "repo": "johnson7788/MultiAgentPPT",
-  "url": "https://raw.githubusercontent.com/johnson7788/MultiAgentPPT/HEAD/docs/process_detail1.png",
-  "alt": "process_detail1.png",
-  "score": -0.25,
-  "type": "image/png",
-  "bytes": 611303,
-  "file": "johnson7788__MultiAgentPPT.jpg",
-  "still": "johnson7788__MultiAgentPPT.jpg"
  },
  "keanu77/htmlpptskill": {
   "repo": "keanu77/htmlpptskill",
@@ -1229,26 +1029,6 @@
   "file": "minorun365__minorun-marp-skill.jpg",
   "still": "minorun365__minorun-marp-skill.jpg"
  },
- "moongiadventures-dev/handdrawn-ppt": {
-  "repo": "moongiadventures-dev/handdrawn-ppt",
-  "url": "https://raw.githubusercontent.com/moongiadventures-dev/handdrawn-ppt/HEAD/docs/demo_slide_chart.png",
-  "alt": "",
-  "score": 1.95,
-  "type": "image/png",
-  "bytes": 382727,
-  "file": "moongiadventures-dev__handdrawn-ppt.jpg",
-  "still": "moongiadventures-dev__handdrawn-ppt.jpg"
- },
- "moyoo0/paper-to-latex-ppt": {
-  "repo": "moyoo0/paper-to-latex-ppt",
-  "url": "https://raw.githubusercontent.com/moyoo0/paper-to-latex-ppt/HEAD/docs/images/example-grid.png",
-  "alt": "Slides grid",
-  "score": 1.95,
-  "type": "image/png",
-  "bytes": 657500,
-  "file": "moyoo0__paper-to-latex-ppt.jpg",
-  "still": "moyoo0__paper-to-latex-ppt.jpg"
- },
  "nexu-io/codex-slides": {
   "repo": "nexu-io/codex-slides",
   "url": "https://raw.githubusercontent.com/nexu-io/codex-slides/HEAD/docs/assets/readme/01-home-community.png",
@@ -1359,16 +1139,6 @@
   "file": "romanticamaj__cinematic-deck.jpg",
   "still": "romanticamaj__cinematic-deck.jpg"
  },
- "sharptoolbox/code-walkthrough-ppt-video": {
-  "repo": "sharptoolbox/code-walkthrough-ppt-video",
-  "url": "https://raw.githubusercontent.com/sharptoolbox/code-walkthrough-ppt-video/HEAD/media/ppt01.png",
-  "alt": "PPT 产品功能讲解效果",
-  "score": 2.0,
-  "type": "image/png",
-  "bytes": 207479,
-  "file": "sharptoolbox__code-walkthrough-ppt-video.jpg",
-  "still": "sharptoolbox__code-walkthrough-ppt-video.jpg"
- },
  "shawnzam/keynot": {
   "repo": "shawnzam/keynot",
   "url": "https://raw.githubusercontent.com/shawnzam/keynot/HEAD/assets/zombies-preview.png",
@@ -1418,16 +1188,6 @@
   "bytes": 7294806,
   "file": "sujunmin__agy-ppt.gif",
   "still": "sujunmin__agy-ppt.jpg"
- },
- "sunchaokun/PPT-Design-Skill": {
-  "repo": "sunchaokun/PPT-Design-Skill",
-  "url": "https://raw.githubusercontent.com/sunchaokun/PPT-Design-Skill/HEAD/examples/site/assets/ai-agent-operating-system/slide01.png",
-  "alt": "",
-  "score": -0.2,
-  "type": "image/png",
-  "bytes": 37687,
-  "file": "sunchaokun__PPT-Design-Skill.jpg",
-  "still": "sunchaokun__PPT-Design-Skill.jpg"
  },
  "tanglele110-hash/zhongguose-ppt-skill": {
   "repo": "tanglele110-hash/zhongguose-ppt-skill",
@@ -1548,36 +1308,6 @@
   "bytes": 2277899,
   "file": "wiltonesten-web__codeximage-to-editable-ppt-v1.jpg",
   "still": "wiltonesten-web__codeximage-to-editable-ppt-v1.jpg"
- },
- "wiltonesten-web/codeximage-to-editable-ppt-v2-1": {
-  "repo": "wiltonesten-web/codeximage-to-editable-ppt-v2-1",
-  "url": "https://raw.githubusercontent.com/wiltonesten-web/codeximage-to-editable-ppt-v2-1/HEAD/examples/case-01-csh-neuroevolution-slide/original-slide.png",
-  "alt": "原始扁平化学术幻灯片",
-  "score": 0.0,
-  "type": "image/png",
-  "bytes": 2277899,
-  "file": "wiltonesten-web__codeximage-to-editable-ppt-v2-1.jpg",
-  "still": "wiltonesten-web__codeximage-to-editable-ppt-v2-1.jpg"
- },
- "wp-a/paper2ppt": {
-  "repo": "wp-a/paper2ppt",
-  "url": "https://raw.githubusercontent.com/wp-a/paper2ppt/HEAD/examples/showcase/slide-05-results.png",
-  "alt": "主要结果页",
-  "score": 1.7,
-  "type": "image/png",
-  "bytes": 130976,
-  "file": "wp-a__paper2ppt.jpg",
-  "still": "wp-a__paper2ppt.jpg"
- },
- "wuyoscar/GPT-Image2-Skill": {
-  "repo": "wuyoscar/GPT-Image2-Skill",
-  "url": "https://raw.githubusercontent.com/wuyoscar/GPT-Image2-Skill/HEAD/docs/illustration/get-prompt-from-image-result.png",
-  "alt": "ImageGen result generated from the reverse-engineered prompt",
-  "score": 1.55,
-  "type": "image/png",
-  "bytes": 2593838,
-  "file": "wuyoscar__GPT-Image2-Skill.jpg",
-  "still": "wuyoscar__GPT-Image2-Skill.jpg"
  },
  "wwe-dog/ppt-image2-editable-rebuild": {
   "repo": "wwe-dog/ppt-image2-editable-rebuild",
